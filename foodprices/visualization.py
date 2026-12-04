@@ -24,6 +24,7 @@ plt.rcParams.update({
 
 
 def _rice(q1, path):
+    """Q1 line chart: yearly rice price per market and the 3-market average."""
     fig, ax = plt.subplots(figsize=(10, 5))
     for market, color, marker in zip(q1["markets"], (BLUE, ORANGE, AQUA), "os^"):
         ax.plot(q1["annual"].index, q1["annual"][market], color=color, marker=marker, ms=4, lw=2, label=market)
@@ -37,6 +38,7 @@ def _rice(q1, path):
 
 
 def _regions(q2, path):
+    """Q2 bar charts: price level and volatility by region."""
     s = q2["summary"].assign(region=lambda d: d["adm1_pcode"].map(REGION_NAMES))
     fig, (a, b) = plt.subplots(1, 2, figsize=(12, 6))
     level = s.sort_values("level_pct")
@@ -53,6 +55,7 @@ def _regions(q2, path):
 
 
 def _heatmap(q2, path):
+    """Q2 heatmap: region against staple."""
     foods = [name for name, _ in STAPLES]
     order = q2["summary"]["adm1_pcode"].tolist()
     grid = q2["by_food"].pivot_table(index="adm1_pcode", columns="commodity", values="level_pct")
@@ -67,12 +70,13 @@ def _heatmap(q2, path):
             ax.text(col, row, f"{round(v) + 0:+.0f}", ha="center", va="center", fontsize=8,
                     color="white" if abs(v) > 28 else INK)
     ax.set_title("Price vs national median by region and staple, 2020+ (%)")
-    fig.colorbar(image, ax=ax, shrink=0.6, extend="both")
+    fig.colorbar(image, ax=ax, shrink=0.6, extend="both", label="% above (+) or below (-) the national median")
     fig.savefig(path)
     plt.close(fig)
 
 
 def _inflation(q3, path):
+    """Q3 bar charts: fastest-rising foods and categories."""
     top = q3["foods"].head(15).iloc[::-1]
     cats = q3["categories"].iloc[::-1]
     fig, (a, b) = plt.subplots(1, 2, figsize=(13, 6), width_ratios=[3, 2])
@@ -89,6 +93,7 @@ def _inflation(q3, path):
 
 
 def save_charts(results, out_dir):
+    """Write the four Matplotlib figures as PNG files."""
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     _rice(results["q1"], out_dir / "q1_rice_trend.png")

@@ -1,0 +1,5 @@
+method,rows,groups,repeats,best_s,median_s,same_result,python,pandas
+pandas transform (used),61865,7526,3,0.0151,0.0161,True,3.13.7,3.0.6
+Python loop over groups,61865,7526,3,8.6241,9.0577,True,3.13.7,3.0.6
+pandas transform (used),247458,8661,3,0.0536,0.0638,True,3.13.7,3.0.6
+Python loop over groups,247458,8661,3,10.7939,13.6856,True,3.13.7,3.0.6
