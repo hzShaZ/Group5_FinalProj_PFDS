@@ -1,0 +1,22 @@
+commodity,unit,category,markets
+Fish (frigate tuna),KG,"meat, fish and eggs",3
+"Fish (mackerel, fresh)",KG,"meat, fish and eggs",0
+Garlic (large),KG,vegetables and fruits,0
+Garlic (small),KG,vegetables and fruits,0
+Maize (white),KG,cereals and tubers,0
+Mangoes (piko),KG,vegetables and fruits,4
+"Meat (pork, hock)",KG,"meat, fish and eggs",1
+"Meat (pork, with fat)",KG,"meat, fish and eggs",0
+Oil (cooking),750 ML,oil and fats,0
+Onions (white),KG,vegetables and fruits,5
+Papaya,KG,vegetables and fruits,0
+Potatoes (Irish),KG,cereals and tubers,3
+Rice (premium),KG,cereals and tubers,0
+Semolina (yellow),KG,cereals and tubers,6
+Shrimp (endeavor),KG,"meat, fish and eggs",0
+Sugar (brown),KG,miscellaneous food,0
+Sugar (white),KG,miscellaneous food,0
+Sweet Potato leaves,KG,vegetables and fruits,6
+Sweet potatoes,KG,cereals and tubers,9
+Taro,KG,cereals and tubers,6
+Water spinach,KG,vegetables and fruits,7

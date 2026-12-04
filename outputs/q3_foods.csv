@@ -1,0 +1,47 @@
+commodity,unit,category,change_pct,markets,naive_change_pct,change_without_aggregates_pct
+"Beans (green, fresh)",KG,vegetables and fruits,53.529,36,49.949,53.529
+Carrots,KG,vegetables and fruits,48.688,71,49.031,48.688
+Beans (string),KG,vegetables and fruits,47.575,38,47.774,47.575
+Tomatoes,KG,vegetables and fruits,42.320,70,45.587,42.320
+Cabbage (chinese),KG,vegetables and fruits,41.562,24,36.424,41.562
+Choko,KG,vegetables and fruits,41.236,51,38.501,41.236
+Ginger,KG,vegetables and fruits,37.401,45,39.471,37.401
+Bananas (lakatan),KG,vegetables and fruits,35.824,55,32.414,35.824
+Bottle gourd,KG,vegetables and fruits,33.728,26,27.953,33.728
+Pineapples,KG,vegetables and fruits,33.055,12,30.915,33.055
+Eggs,Unit,"meat, fish and eggs",31.636,65,31.062,31.636
+Eggplants,KG,vegetables and fruits,30.777,77,32.436,30.777
+Maize (yellow),KG,cereals and tubers,29.214,11,36.237,29.214
+Groundnuts (unshelled),KG,pulses and nuts,29.144,11,41.221,29.144
+Coconut,KG,vegetables and fruits,28.725,70,28.928,28.725
+Meat (beef),KG,"meat, fish and eggs",27.049,59,27.303,27.049
+Eggs (duck),Unit,"meat, fish and eggs",26.961,12,34.812,26.961
+"Meat (beef, chops with bones)",KG,"meat, fish and eggs",26.378,70,27.614,26.378
+Bitter melon,KG,vegetables and fruits,26.370,73,28.369,26.370
+Onions (red),KG,vegetables and fruits,26.238,59,28.428,26.238
+Fish (roundscad),KG,"meat, fish and eggs",24.113,69,23.123,24.113
+Squashes,KG,vegetables and fruits,23.650,62,21.397,23.650
+Fish (milkfish),KG,"meat, fish and eggs",23.624,73,24.257,23.624
+Meat (pork),KG,"meat, fish and eggs",23.597,65,22.524,23.597
+Calamansi,KG,vegetables and fruits,23.290,38,27.252,23.290
+Fish (tilapia),KG,"meat, fish and eggs",22.966,67,22.482,22.966
+Garlic,KG,vegetables and fruits,22.882,36,13.469,22.882
+"Meat (chicken, whole)",KG,"meat, fish and eggs",22.739,61,22.067,22.739
+"Meat (pork, with bones)",KG,"meat, fish and eggs",22.375,70,23.606,22.375
+Fish (redbelly yellowtail fusilier),KG,"meat, fish and eggs",20.206,22,23.562,20.206
+Mandarins,KG,vegetables and fruits,19.959,11,20.419,19.959
+Fish (threadfin bream),KG,"meat, fish and eggs",19.751,14,17.927,19.751
+Bananas (latundan),KG,vegetables and fruits,19.244,42,14.083,19.244
+Fish (slipmouth),KG,"meat, fish and eggs",18.250,20,19.829,18.250
+Crab,KG,"meat, fish and eggs",18.183,49,18.015,18.183
+Groundnuts (shelled),KG,pulses and nuts,17.695,38,19.670,17.695
+Semolina (white),KG,cereals and tubers,16.232,10,14.964,16.232
+Cabbage,KG,vegetables and fruits,15.373,70,12.112,16.000
+Mangoes (carabao),KG,vegetables and fruits,14.123,46,19.528,14.123
+Rice (well milled),KG,cereals and tubers,14.058,76,15.336,14.026
+Rice (special),KG,cereals and tubers,13.414,75,14.581,13.414
+"Rice (regular, milled)",KG,cereals and tubers,12.057,79,13.192,12.057
+Anchovies,KG,"meat, fish and eggs",11.583,61,11.041,11.583
+Shrimp (tiger),KG,"meat, fish and eggs",10.492,53,12.943,10.492
+Beans (mung),KG,pulses and nuts,8.637,52,9.902,8.637
+Bananas (saba),KG,vegetables and fruits,7.452,16,12.146,7.452

@@ -1,0 +1,26 @@
+{
+  "wfp_food_prices_phl.csv.gz": {
+    "url": "https://data.humdata.org/dataset/ea251823-8694-47b4-82d0-7d27f00e8aba/resource/9a842d72-0d7d-4922-ad0e-eb8106c1ab0e/download/wfp_food_prices_phl.csv",
+    "sha256": "bc86bd6df5eb8f1345be23be3c965ab0da1bdf2b28c19e2429b6f3c8c4cf91c5",
+    "bytes": 2451765,
+    "retrieved": "2026-12-04"
+  },
+  "wfp_markets_phl.csv": {
+    "url": "https://data.humdata.org/dataset/ea251823-8694-47b4-82d0-7d27f00e8aba/resource/a87d0698-ee0b-40c8-96c3-d1ec4616d7bf/download/wfp_markets_phl.csv",
+    "sha256": "70187913069a8c29667e559dbf0cb0efee096dbfcb256e99a15d681e1944a553",
+    "bytes": 8002,
+    "retrieved": "2026-12-04"
+  },
+  "phl_admin_boundaries.xlsx": {
+    "url": "https://data.humdata.org/dataset/caf116df-f984-4deb-85ca-41b349d3f313/resource/159ffd3d-679f-431c-812f-b6d6f957045e/download/phl_admin_boundaries.xlsx",
+    "sha256": "3fbaa5f9aab058960ec48e8c8c490b8c7e1257db911913f967d70a7497091f49",
+    "bytes": 9260463,
+    "retrieved": "2026-12-04"
+  },
+  "phl_adm1_simplified.geojson": {
+    "url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/PHL/ADM1/geoBoundaries-PHL-ADM1_simplified.geojson",
+    "sha256": "0ac43c7f5a43d455a08fa66af5d0c98c8d7f8b54a491ab0318d7b8f44cbf1e0e",
+    "bytes": 3181411,
+    "retrieved": "2026-12-04"
+  }
+}

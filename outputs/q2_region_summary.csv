@@ -1,0 +1,18 @@
+adm1_pcode,level_pct,level_median_pct,volatility_pct,foods,markets,unchanged_pct,region
+PH08,5.819,5.193,4.311,8,7,13.753,Eastern Visayas (VIII)
+PH05,3.588,0.292,4.247,8,8,7.222,Bicol (V)
+PH07,3.373,2.600,4.888,8,5,10.151,Central Visayas (VII)
+PH04,2.900,2.741,4.149,8,6,11.301,Calabarzon (IV-A)
+PH17,2.760,1.911,4.359,8,6,13.787,Mimaropa (IV-B)
+PH13,1.094,0.814,4.072,8,1,1.459,NCR
+PH16,0.669,0.526,3.832,8,6,11.233,Caraga (XIII)
+PH19,0.554,4.628,4.525,8,6,22.472,BARMM
+PH10,0.293,0.000,4.024,8,6,13.470,Northern Mindanao (X)
+PH06,0.275,0.658,4.410,8,7,12.433,Western Visayas (VI)
+PH11,-2.490,-1.688,4.404,8,6,5.162,Davao (XI)
+PH14,-2.596,-0.431,3.449,8,7,17.090,Cordillera (CAR)
+PH03,-3.471,-3.679,4.707,8,9,6.557,Central Luzon (III)
+PH12,-4.852,-1.494,4.121,8,6,11.837,Soccsksargen (XII)
+PH02,-4.855,-1.628,4.263,8,5,11.244,Cagayan Valley (II)
+PH01,-5.497,-4.032,3.960,8,5,16.457,Ilocos (I)
+PH09,-5.498,-2.102,5.738,8,4,7.595,Zamboanga Peninsula (IX)

@@ -1,0 +1,325 @@
+date,market_id,category,commodity,commodity_id,unit,priceflag,pricetype,price,year,month,is_aggregate,is_spike,market,admin1,admin2,latitude,longitude,adm1_pcode,adm2_pcode
+2009-05-15,183,"meat, fish and eggs","Meat (beef, chops with bones)",123,KG,actual,Retail,15.540,2009,5,False,True,Shariff Aguak,Autonomous region in Muslim Mindanao,Maguindanao,6.860,124.440,PH19,
+2010-11-15,168,vegetables and fruits,Tomatoes,114,KG,actual,Retail,123.270,2010,11,False,True,La Trinidad,Cordillera Administrative region,Benguet,16.450,120.590,PH14,PH14011
+2014-12-15,183,vegetables and fruits,Garlic,105,KG,actual,Retail,99.890,2014,12,False,True,Shariff Aguak,Autonomous region in Muslim Mindanao,Maguindanao,6.860,124.440,PH19,
+2015-02-15,170,vegetables and fruits,Cabbage,181,KG,actual,Wholesale,7.520,2015,2,False,True,Tuguegarao City,Region II,Cagayan,17.610,121.730,PH02,PH02015
+2015-03-15,170,vegetables and fruits,Onions (white),111,KG,actual,Retail,18.910,2015,3,False,True,Tuguegarao City,Region II,Cagayan,17.610,121.730,PH02,PH02015
+2015-05-15,179,vegetables and fruits,Garlic,105,KG,actual,Retail,594.440,2015,5,False,True,Tubod,Region X,Lanao del Norte,8.220,124.250,PH10,PH10035
+2015-06-15,179,vegetables and fruits,Garlic,105,KG,actual,Retail,536.150,2015,6,False,True,Tubod,Region X,Lanao del Norte,8.220,124.250,PH10,PH10035
+2015-08-15,170,"meat, fish and eggs",Eggs,92,Unit,actual,Wholesale,25.000,2015,8,False,True,Tuguegarao City,Region II,Cagayan,17.610,121.730,PH02,PH02015
+2015-08-15,181,vegetables and fruits,Tomatoes,114,KG,actual,Retail,13.260,2015,8,False,True,Koronadal,Region XII,South Cotabato,6.500,124.850,PH12,PH12063
+2016-03-15,179,vegetables and fruits,Garlic,105,KG,actual,Retail,450.000,2016,3,False,True,Tubod,Region X,Lanao del Norte,8.220,124.250,PH10,PH10035
+2016-04-15,179,vegetables and fruits,Tomatoes,114,KG,actual,Wholesale,51.540,2016,4,False,True,Tubod,Region X,Lanao del Norte,8.220,124.250,PH10,PH10035
+2016-07-15,168,vegetables and fruits,Cabbage,181,KG,actual,Wholesale,1.600,2016,7,False,True,La Trinidad,Cordillera Administrative region,Benguet,16.450,120.590,PH14,PH14011
+2017-07-15,170,vegetables and fruits,Tomatoes,114,KG,actual,Retail,11.770,2017,7,False,True,Tuguegarao City,Region II,Cagayan,17.610,121.730,PH02,PH02015
+2020-05-15,4327,vegetables and fruits,Bananas (latundan),846,KG,actual,Retail,15.770,2020,5,False,True,Maguindanao,Autonomous region in Muslim Mindanao,Maguindanao,6.720,124.790,PH19,
+2020-05-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,24.890,2020,5,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2020-05-15,4329,"meat, fish and eggs",Fish (frigate tuna),865,KG,actual,Retail,50.520,2020,5,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2020-05-15,4329,"meat, fish and eggs",Fish (redbelly yellowtail fusilier),861,KG,actual,Retail,61.850,2020,5,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2020-05-15,4329,"meat, fish and eggs",Fish (threadfin bream),859,KG,actual,Retail,68.130,2020,5,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2020-05-15,4266,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,500.000,2020,5,False,True,Mountain Province,Cordillera Administrative region,Mountain Province,17.090,120.980,PH14,PH14044
+2020-05-15,4358,"meat, fish and eggs",Fish (roundscad),841,KG,actual,Retail,50.000,2020,5,False,True,Palawan,Region IV-B,Palawan,9.780,118.740,PH17,PH17053
+2020-05-15,4286,vegetables and fruits,Sweet Potato leaves,853,KG,actual,Retail,10.000,2020,5,False,True,Camarines Norte,Region V,Camarines Norte,14.120,122.960,PH05,PH05016
+2020-05-15,4286,vegetables and fruits,Water spinach,788,KG,actual,Retail,10.000,2020,5,False,True,Camarines Norte,Region V,Camarines Norte,14.120,122.960,PH05,PH05016
+2020-05-15,4288,vegetables and fruits,Beans (string),406,KG,actual,Retail,16.800,2020,5,False,True,Catanduanes,Region V,Catanduanes,13.580,124.230,PH05,PH05020
+2020-05-15,4300,vegetables and fruits,Mandarins,830,KG,actual,Retail,13.140,2020,5,False,True,Eastern Samar,Region VIII,Eastern Samar,11.610,125.430,PH08,PH08026
+2020-05-15,4304,vegetables and fruits,Calamansi,847,KG,actual,Retail,200.000,2020,5,False,True,Southern Leyte,Region VIII,Southern Leyte,10.130,124.830,PH08,PH08064
+2020-05-15,4313,vegetables and fruits,Mandarins,830,KG,actual,Retail,7.920,2020,5,False,True,Davao de Oro,Region XI,Compostela Valley,7.600,125.970,PH11,PH11082
+2020-06-15,4327,vegetables and fruits,Bananas (latundan),846,KG,actual,Retail,13.550,2020,6,False,True,Maguindanao,Autonomous region in Muslim Mindanao,Maguindanao,6.720,124.790,PH19,
+2020-06-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,24.820,2020,6,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2020-06-15,4329,"meat, fish and eggs",Fish (redbelly yellowtail fusilier),861,KG,actual,Retail,61.850,2020,6,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2020-06-15,4329,"meat, fish and eggs",Fish (threadfin bream),859,KG,actual,Retail,68.130,2020,6,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2020-06-15,4266,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,500.000,2020,6,False,True,Mountain Province,Cordillera Administrative region,Mountain Province,17.090,120.980,PH14,PH14044
+2020-06-15,4271,vegetables and fruits,Tomatoes,114,KG,actual,Retail,13.080,2020,6,False,True,Nueva Vizcaya,Region II,Nueva Vizcaya,16.490,121.150,PH02,PH02050
+2020-06-15,4286,vegetables and fruits,Sweet Potato leaves,853,KG,actual,Retail,10.000,2020,6,False,True,Camarines Norte,Region V,Camarines Norte,14.120,122.960,PH05,PH05016
+2020-06-15,4286,vegetables and fruits,Water spinach,788,KG,actual,Retail,10.000,2020,6,False,True,Camarines Norte,Region V,Camarines Norte,14.120,122.960,PH05,PH05016
+2020-06-15,4288,vegetables and fruits,Beans (string),406,KG,actual,Retail,15.000,2020,6,False,True,Catanduanes,Region V,Catanduanes,13.580,124.230,PH05,PH05020
+2020-06-15,4287,vegetables and fruits,Sweet Potato leaves,853,KG,actual,Retail,12.580,2020,6,False,True,Camarines Sur,Region V,Masbate,12.550,123.270,PH05,PH05041
+2020-06-15,4300,vegetables and fruits,Mandarins,830,KG,actual,Retail,14.830,2020,6,False,True,Eastern Samar,Region VIII,Eastern Samar,11.610,125.430,PH08,PH08026
+2020-06-15,4304,vegetables and fruits,Calamansi,847,KG,actual,Retail,241.540,2020,6,False,True,Southern Leyte,Region VIII,Southern Leyte,10.130,124.830,PH08,PH08064
+2020-06-15,4313,vegetables and fruits,Mandarins,830,KG,actual,Retail,9.540,2020,6,False,True,Davao de Oro,Region XI,Compostela Valley,7.600,125.970,PH11,PH11082
+2020-07-15,4327,vegetables and fruits,Bananas (latundan),846,KG,actual,Retail,13.560,2020,7,False,True,Maguindanao,Autonomous region in Muslim Mindanao,Maguindanao,6.720,124.790,PH19,
+2020-07-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,24.570,2020,7,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2020-07-15,4329,"meat, fish and eggs",Fish (redbelly yellowtail fusilier),861,KG,actual,Retail,61.850,2020,7,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2020-07-15,4329,"meat, fish and eggs",Fish (threadfin bream),859,KG,actual,Retail,68.130,2020,7,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2020-07-15,4266,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,497.500,2020,7,False,True,Mountain Province,Cordillera Administrative region,Mountain Province,17.090,120.980,PH14,PH14044
+2020-07-15,4271,vegetables and fruits,"Beans (green, fresh)",458,KG,actual,Retail,17.080,2020,7,False,True,Nueva Vizcaya,Region II,Nueva Vizcaya,16.490,121.150,PH02,PH02050
+2020-07-15,4306,vegetables and fruits,Mangoes (carabao),848,KG,actual,Retail,31.850,2020,7,False,True,Zamboanga del Sur,Region IX,Zamboanga del Sur,7.820,123.440,PH09,PH09073
+2020-07-15,4306,vegetables and fruits,Mangoes (piko),855,KG,actual,Retail,23.140,2020,7,False,True,Zamboanga del Sur,Region IX,Zamboanga del Sur,7.820,123.440,PH09,PH09073
+2020-07-15,4286,vegetables and fruits,Sweet Potato leaves,853,KG,actual,Retail,10.000,2020,7,False,True,Camarines Norte,Region V,Camarines Norte,14.120,122.960,PH05,PH05016
+2020-07-15,4286,vegetables and fruits,Water spinach,788,KG,actual,Retail,10.000,2020,7,False,True,Camarines Norte,Region V,Camarines Norte,14.120,122.960,PH05,PH05016
+2020-07-15,4288,vegetables and fruits,Beans (string),406,KG,actual,Retail,12.220,2020,7,False,True,Catanduanes,Region V,Catanduanes,13.580,124.230,PH05,PH05020
+2020-07-15,4300,vegetables and fruits,Mandarins,830,KG,actual,Retail,14.140,2020,7,False,True,Eastern Samar,Region VIII,Eastern Samar,11.610,125.430,PH08,PH08026
+2020-07-15,4304,vegetables and fruits,Calamansi,847,KG,actual,Retail,200.000,2020,7,False,True,Southern Leyte,Region VIII,Southern Leyte,10.130,124.830,PH08,PH08064
+2020-07-15,4313,vegetables and fruits,Choko,851,KG,actual,Retail,5.740,2020,7,False,True,Davao de Oro,Region XI,Compostela Valley,7.600,125.970,PH11,PH11082
+2020-07-15,4313,vegetables and fruits,Mandarins,830,KG,actual,Retail,12.500,2020,7,False,True,Davao de Oro,Region XI,Compostela Valley,7.600,125.970,PH11,PH11082
+2020-07-15,4313,vegetables and fruits,Sweet Potato leaves,853,KG,actual,Retail,10.000,2020,7,False,True,Davao de Oro,Region XI,Compostela Valley,7.600,125.970,PH11,PH11082
+2020-07-15,4313,vegetables and fruits,Water spinach,788,KG,actual,Retail,10.000,2020,7,False,True,Davao de Oro,Region XI,Compostela Valley,7.600,125.970,PH11,PH11082
+2020-08-15,4327,vegetables and fruits,Bananas (latundan),846,KG,actual,Retail,14.630,2020,8,False,True,Maguindanao,Autonomous region in Muslim Mindanao,Maguindanao,6.720,124.790,PH19,
+2020-08-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,24.460,2020,8,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2020-08-15,4329,"meat, fish and eggs",Fish (redbelly yellowtail fusilier),861,KG,actual,Retail,61.850,2020,8,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2020-08-15,4329,"meat, fish and eggs",Fish (threadfin bream),859,KG,actual,Retail,68.130,2020,8,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2020-08-15,4263,cereals and tubers,Taro,598,KG,actual,Retail,10.000,2020,8,False,True,Apayao,Cordillera Administrative region,Apayao,18.010,121.190,PH14,PH14081
+2020-08-15,4263,vegetables and fruits,Pineapples,524,KG,actual,Retail,12.500,2020,8,False,True,Apayao,Cordillera Administrative region,Apayao,18.010,121.190,PH14,PH14081
+2020-08-15,4266,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,500.800,2020,8,False,True,Mountain Province,Cordillera Administrative region,Mountain Province,17.090,120.980,PH14,PH14044
+2020-08-15,4269,vegetables and fruits,Sweet Potato leaves,853,KG,actual,Retail,11.620,2020,8,False,True,La Union (Ilocos Region),Region I,La Union,16.620,120.310,PH01,PH01033
+2020-08-15,4306,vegetables and fruits,Mangoes (piko),855,KG,actual,Retail,20.660,2020,8,False,True,Zamboanga del Sur,Region IX,Zamboanga del Sur,7.820,123.440,PH09,PH09073
+2020-08-15,4286,vegetables and fruits,Sweet Potato leaves,853,KG,actual,Retail,10.000,2020,8,False,True,Camarines Norte,Region V,Camarines Norte,14.120,122.960,PH05,PH05016
+2020-08-15,4286,vegetables and fruits,Water spinach,788,KG,actual,Retail,10.000,2020,8,False,True,Camarines Norte,Region V,Camarines Norte,14.120,122.960,PH05,PH05016
+2020-08-15,4287,vegetables and fruits,Sweet Potato leaves,853,KG,actual,Retail,12.460,2020,8,False,True,Camarines Sur,Region V,Masbate,12.550,123.270,PH05,PH05041
+2020-08-15,4300,vegetables and fruits,Mandarins,830,KG,actual,Retail,14.260,2020,8,False,True,Eastern Samar,Region VIII,Eastern Samar,11.610,125.430,PH08,PH08026
+2020-08-15,4304,vegetables and fruits,Calamansi,847,KG,actual,Retail,200.000,2020,8,False,True,Southern Leyte,Region VIII,Southern Leyte,10.130,124.830,PH08,PH08064
+2020-08-15,4313,vegetables and fruits,Choko,851,KG,actual,Retail,4.750,2020,8,False,True,Davao de Oro,Region XI,Compostela Valley,7.600,125.970,PH11,PH11082
+2020-08-15,4313,vegetables and fruits,Mandarins,830,KG,actual,Retail,15.000,2020,8,False,True,Davao de Oro,Region XI,Compostela Valley,7.600,125.970,PH11,PH11082
+2020-08-15,4313,vegetables and fruits,Sweet Potato leaves,853,KG,actual,Retail,10.000,2020,8,False,True,Davao de Oro,Region XI,Compostela Valley,7.600,125.970,PH11,PH11082
+2020-08-15,4313,vegetables and fruits,Water spinach,788,KG,actual,Retail,10.000,2020,8,False,True,Davao de Oro,Region XI,Compostela Valley,7.600,125.970,PH11,PH11082
+2020-09-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,24.460,2020,9,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2020-09-15,4329,"meat, fish and eggs",Fish (redbelly yellowtail fusilier),861,KG,actual,Retail,61.850,2020,9,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2020-09-15,4329,"meat, fish and eggs",Fish (threadfin bream),859,KG,actual,Retail,68.130,2020,9,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2020-09-15,4266,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,501.000,2020,9,False,True,Mountain Province,Cordillera Administrative region,Mountain Province,17.090,120.980,PH14,PH14044
+2020-09-15,4269,vegetables and fruits,Sweet Potato leaves,853,KG,actual,Retail,10.000,2020,9,False,True,La Union (Ilocos Region),Region I,La Union,16.620,120.310,PH01,PH01033
+2020-09-15,4269,vegetables and fruits,Water spinach,788,KG,actual,Retail,10.000,2020,9,False,True,La Union (Ilocos Region),Region I,La Union,16.620,120.310,PH01,PH01033
+2020-09-15,4276,vegetables and fruits,Mandarins,830,KG,actual,Retail,141.420,2020,9,False,True,Pampanga,Region III,Bulacan,15.020,121.090,PH03,PH03014
+2020-09-15,4286,vegetables and fruits,Sweet Potato leaves,853,KG,actual,Retail,10.200,2020,9,False,True,Camarines Norte,Region V,Camarines Norte,14.120,122.960,PH05,PH05016
+2020-09-15,4286,vegetables and fruits,Water spinach,788,KG,actual,Retail,10.340,2020,9,False,True,Camarines Norte,Region V,Camarines Norte,14.120,122.960,PH05,PH05016
+2020-09-15,4288,vegetables and fruits,Beans (string),406,KG,actual,Retail,15.400,2020,9,False,True,Catanduanes,Region V,Catanduanes,13.580,124.230,PH05,PH05020
+2020-09-15,4287,vegetables and fruits,Sweet Potato leaves,853,KG,actual,Retail,12.330,2020,9,False,True,Camarines Sur,Region V,Masbate,12.550,123.270,PH05,PH05041
+2020-09-15,4304,vegetables and fruits,Calamansi,847,KG,actual,Retail,200.000,2020,9,False,True,Southern Leyte,Region VIII,Southern Leyte,10.130,124.830,PH08,PH08064
+2020-09-15,4310,vegetables and fruits,Beans (string),406,KG,actual,Retail,15.000,2020,9,False,True,Lanao del Norte,Region X,Lanao del Norte,8.040,123.800,PH10,PH10035
+2020-09-15,4313,vegetables and fruits,Choko,851,KG,actual,Retail,5.200,2020,9,False,True,Davao de Oro,Region XI,Compostela Valley,7.600,125.970,PH11,PH11082
+2020-09-15,4313,vegetables and fruits,Sweet Potato leaves,853,KG,actual,Retail,10.000,2020,9,False,True,Davao de Oro,Region XI,Compostela Valley,7.600,125.970,PH11,PH11082
+2020-09-15,4313,vegetables and fruits,Water spinach,788,KG,actual,Retail,10.000,2020,9,False,True,Davao de Oro,Region XI,Compostela Valley,7.600,125.970,PH11,PH11082
+2020-09-15,4362,vegetables and fruits,Beans (string),406,KG,actual,Retail,13.330,2020,9,False,True,South Cotabato,Region XII,South Cotabato,6.500,124.840,PH12,PH12063
+2020-09-15,4362,vegetables and fruits,Cabbage (chinese),843,KG,actual,Retail,10.000,2020,9,False,True,South Cotabato,Region XII,South Cotabato,6.500,124.840,PH12,PH12063
+2020-09-15,4362,vegetables and fruits,Sweet Potato leaves,853,KG,actual,Retail,10.000,2020,9,False,True,South Cotabato,Region XII,South Cotabato,6.500,124.840,PH12,PH12063
+2020-09-15,4362,vegetables and fruits,Water spinach,788,KG,actual,Retail,10.000,2020,9,False,True,South Cotabato,Region XII,South Cotabato,6.500,124.840,PH12,PH12063
+2020-10-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,24.410,2020,10,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2020-10-15,4329,"meat, fish and eggs",Fish (redbelly yellowtail fusilier),861,KG,actual,Retail,61.850,2020,10,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2020-10-15,4329,"meat, fish and eggs",Fish (threadfin bream),859,KG,actual,Retail,68.130,2020,10,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2020-10-15,4266,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,480.500,2020,10,False,True,Mountain Province,Cordillera Administrative region,Mountain Province,17.090,120.980,PH14,PH14044
+2020-10-15,4286,vegetables and fruits,Sweet Potato leaves,853,KG,actual,Retail,10.000,2020,10,False,True,Camarines Norte,Region V,Camarines Norte,14.120,122.960,PH05,PH05016
+2020-10-15,4286,vegetables and fruits,Water spinach,788,KG,actual,Retail,10.000,2020,10,False,True,Camarines Norte,Region V,Camarines Norte,14.120,122.960,PH05,PH05016
+2020-10-15,4288,vegetables and fruits,Beans (string),406,KG,actual,Retail,16.800,2020,10,False,True,Catanduanes,Region V,Catanduanes,13.580,124.230,PH05,PH05020
+2020-10-15,4300,vegetables and fruits,Mandarins,830,KG,actual,Retail,15.000,2020,10,False,True,Eastern Samar,Region VIII,Eastern Samar,11.610,125.430,PH08,PH08026
+2020-10-15,4304,vegetables and fruits,Calamansi,847,KG,actual,Retail,200.000,2020,10,False,True,Southern Leyte,Region VIII,Southern Leyte,10.130,124.830,PH08,PH08064
+2020-10-15,4310,vegetables and fruits,Cabbage (chinese),843,KG,actual,Retail,20.000,2020,10,False,True,Lanao del Norte,Region X,Lanao del Norte,8.040,123.800,PH10,PH10035
+2020-10-15,4313,vegetables and fruits,Choko,851,KG,actual,Retail,6.680,2020,10,False,True,Davao de Oro,Region XI,Compostela Valley,7.600,125.970,PH11,PH11082
+2020-10-15,4313,vegetables and fruits,Mandarins,830,KG,actual,Retail,14.690,2020,10,False,True,Davao de Oro,Region XI,Compostela Valley,7.600,125.970,PH11,PH11082
+2020-10-15,4313,vegetables and fruits,Sweet Potato leaves,853,KG,actual,Retail,10.000,2020,10,False,True,Davao de Oro,Region XI,Compostela Valley,7.600,125.970,PH11,PH11082
+2020-10-15,4313,vegetables and fruits,Water spinach,788,KG,actual,Retail,10.000,2020,10,False,True,Davao de Oro,Region XI,Compostela Valley,7.600,125.970,PH11,PH11082
+2020-10-15,4362,vegetables and fruits,Beans (string),406,KG,actual,Retail,11.880,2020,10,False,True,South Cotabato,Region XII,South Cotabato,6.500,124.840,PH12,PH12063
+2020-10-15,4362,vegetables and fruits,Cabbage (chinese),843,KG,actual,Retail,10.000,2020,10,False,True,South Cotabato,Region XII,South Cotabato,6.500,124.840,PH12,PH12063
+2020-10-15,4362,vegetables and fruits,Sweet Potato leaves,853,KG,actual,Retail,10.000,2020,10,False,True,South Cotabato,Region XII,South Cotabato,6.500,124.840,PH12,PH12063
+2020-10-15,4362,vegetables and fruits,Water spinach,788,KG,actual,Retail,10.000,2020,10,False,True,South Cotabato,Region XII,South Cotabato,6.500,124.840,PH12,PH12063
+2020-11-15,4325,"meat, fish and eggs",Fish (roundscad),841,KG,actual,Retail,50.000,2020,11,False,True,Basilan,Autonomous region in Muslim Mindanao,Basilan,6.660,122.140,PH19,PH19007
+2020-11-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,24.820,2020,11,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2020-11-15,4329,"meat, fish and eggs",Fish (frigate tuna),865,KG,actual,Retail,51.060,2020,11,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2020-11-15,4329,"meat, fish and eggs",Fish (redbelly yellowtail fusilier),861,KG,actual,Retail,61.850,2020,11,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2020-11-15,4329,"meat, fish and eggs",Fish (roundscad),841,KG,actual,Retail,53.670,2020,11,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2020-11-15,4329,"meat, fish and eggs",Fish (threadfin bream),859,KG,actual,Retail,68.130,2020,11,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2020-11-15,4353,vegetables and fruits,Coconut,684,KG,actual,Retail,394.770,2020,11,False,True,Benguet,Cordillera Administrative region,Benguet,16.450,120.590,PH14,PH14011
+2020-11-15,4353,vegetables and fruits,Papaya,408,KG,actual,Retail,150.710,2020,11,False,True,Benguet,Cordillera Administrative region,Benguet,16.450,120.590,PH14,PH14011
+2020-11-15,4266,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,480.500,2020,11,False,True,Mountain Province,Cordillera Administrative region,Mountain Province,17.090,120.980,PH14,PH14044
+2020-11-15,4286,vegetables and fruits,Sweet Potato leaves,853,KG,actual,Retail,10.000,2020,11,False,True,Camarines Norte,Region V,Camarines Norte,14.120,122.960,PH05,PH05016
+2020-11-15,4286,vegetables and fruits,Water spinach,788,KG,actual,Retail,10.000,2020,11,False,True,Camarines Norte,Region V,Camarines Norte,14.120,122.960,PH05,PH05016
+2020-11-15,4300,vegetables and fruits,Mandarins,830,KG,actual,Retail,15.000,2020,11,False,True,Eastern Samar,Region VIII,Eastern Samar,11.610,125.430,PH08,PH08026
+2020-11-15,4304,vegetables and fruits,Calamansi,847,KG,actual,Retail,200.000,2020,11,False,True,Southern Leyte,Region VIII,Southern Leyte,10.130,124.830,PH08,PH08064
+2020-11-15,4310,vegetables and fruits,Beans (string),406,KG,actual,Retail,20.000,2020,11,False,True,Lanao del Norte,Region X,Lanao del Norte,8.040,123.800,PH10,PH10035
+2020-11-15,4310,vegetables and fruits,Cabbage (chinese),843,KG,actual,Retail,20.000,2020,11,False,True,Lanao del Norte,Region X,Lanao del Norte,8.040,123.800,PH10,PH10035
+2020-11-15,4313,vegetables and fruits,Mandarins,830,KG,actual,Retail,10.000,2020,11,False,True,Davao de Oro,Region XI,Compostela Valley,7.600,125.970,PH11,PH11082
+2020-11-15,4362,vegetables and fruits,Beans (string),406,KG,actual,Retail,12.400,2020,11,False,True,South Cotabato,Region XII,South Cotabato,6.500,124.840,PH12,PH12063
+2020-11-15,4362,vegetables and fruits,Cabbage (chinese),843,KG,actual,Retail,10.000,2020,11,False,True,South Cotabato,Region XII,South Cotabato,6.500,124.840,PH12,PH12063
+2020-11-15,4362,vegetables and fruits,Sweet Potato leaves,853,KG,actual,Retail,10.000,2020,11,False,True,South Cotabato,Region XII,South Cotabato,6.500,124.840,PH12,PH12063
+2020-11-15,4362,vegetables and fruits,Water spinach,788,KG,actual,Retail,10.000,2020,11,False,True,South Cotabato,Region XII,South Cotabato,6.500,124.840,PH12,PH12063
+2020-12-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,24.530,2020,12,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2020-12-15,4329,"meat, fish and eggs",Fish (frigate tuna),865,KG,actual,Retail,51.100,2020,12,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2020-12-15,4329,"meat, fish and eggs","Fish (mackerel, fresh)",744,KG,actual,Retail,62.280,2020,12,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2020-12-15,4329,"meat, fish and eggs",Fish (redbelly yellowtail fusilier),861,KG,actual,Retail,61.460,2020,12,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2020-12-15,4329,"meat, fish and eggs",Fish (roundscad),841,KG,actual,Retail,52.780,2020,12,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2020-12-15,4329,"meat, fish and eggs",Fish (threadfin bream),859,KG,actual,Retail,67.590,2020,12,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2020-12-15,4266,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,450.000,2020,12,False,True,Mountain Province,Cordillera Administrative region,Mountain Province,17.090,120.980,PH14,PH14044
+2020-12-15,4274,vegetables and fruits,Coconut,684,KG,actual,Retail,80.600,2020,12,False,True,Bataan,Region III,Bataan,14.670,120.530,PH03,PH03008
+2020-12-15,4286,vegetables and fruits,Sweet Potato leaves,853,KG,actual,Retail,10.000,2020,12,False,True,Camarines Norte,Region V,Camarines Norte,14.120,122.960,PH05,PH05016
+2020-12-15,4286,vegetables and fruits,Water spinach,788,KG,actual,Retail,10.000,2020,12,False,True,Camarines Norte,Region V,Camarines Norte,14.120,122.960,PH05,PH05016
+2020-12-15,4300,vegetables and fruits,Mandarins,830,KG,actual,Retail,14.080,2020,12,False,True,Eastern Samar,Region VIII,Eastern Samar,11.610,125.430,PH08,PH08026
+2020-12-15,4304,vegetables and fruits,Calamansi,847,KG,actual,Retail,200.000,2020,12,False,True,Southern Leyte,Region VIII,Southern Leyte,10.130,124.830,PH08,PH08064
+2020-12-15,4310,vegetables and fruits,Beans (string),406,KG,actual,Retail,21.920,2020,12,False,True,Lanao del Norte,Region X,Lanao del Norte,8.040,123.800,PH10,PH10035
+2020-12-15,4313,vegetables and fruits,Mandarins,830,KG,actual,Retail,8.750,2020,12,False,True,Davao de Oro,Region XI,Compostela Valley,7.600,125.970,PH11,PH11082
+2020-12-15,4362,vegetables and fruits,Beans (string),406,KG,actual,Retail,13.570,2020,12,False,True,South Cotabato,Region XII,South Cotabato,6.500,124.840,PH12,PH12063
+2020-12-15,4362,vegetables and fruits,Cabbage (chinese),843,KG,actual,Retail,10.000,2020,12,False,True,South Cotabato,Region XII,South Cotabato,6.500,124.840,PH12,PH12063
+2020-12-15,4362,vegetables and fruits,Sweet Potato leaves,853,KG,actual,Retail,10.000,2020,12,False,True,South Cotabato,Region XII,South Cotabato,6.500,124.840,PH12,PH12063
+2020-12-15,4362,vegetables and fruits,Water spinach,788,KG,actual,Retail,10.000,2020,12,False,True,South Cotabato,Region XII,South Cotabato,6.500,124.840,PH12,PH12063
+2021-01-15,167,vegetables and fruits,Water spinach,788,KG,actual,Retail,99.070,2021,1,False,True,Metro Manila,National Capital region,Metropolitan Manila,14.600,120.980,PH13,
+2021-01-15,4299,vegetables and fruits,Bananas (latundan),846,KG,actual,Retail,5.880,2021,1,False,True,Biliran,Region VIII,Biliran,11.560,124.390,PH08,PH08078
+2021-02-15,167,vegetables and fruits,Water spinach,788,KG,actual,Retail,94.710,2021,2,False,True,Metro Manila,National Capital region,Metropolitan Manila,14.600,120.980,PH13,
+2021-02-15,4299,vegetables and fruits,Bananas (latundan),846,KG,actual,Retail,5.880,2021,2,False,True,Biliran,Region VIII,Biliran,11.560,124.390,PH08,PH08078
+2021-03-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,43.330,2021,3,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2021-03-15,4285,vegetables and fruits,Tomatoes,114,KG,actual,Retail,156.250,2021,3,False,True,Romblon,Region IV-B,Romblon,12.580,122.270,PH17,PH17059
+2021-03-15,4299,vegetables and fruits,Bananas (latundan),846,KG,actual,Retail,5.880,2021,3,False,True,Biliran,Region VIII,Biliran,11.560,124.390,PH08,PH08078
+2021-04-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,43.330,2021,4,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2021-04-15,4285,vegetables and fruits,Squashes,340,KG,actual,Retail,106.250,2021,4,False,True,Romblon,Region IV-B,Romblon,12.580,122.270,PH17,PH17059
+2021-04-15,4299,vegetables and fruits,Bananas (latundan),846,KG,actual,Retail,5.880,2021,4,False,True,Biliran,Region VIII,Biliran,11.560,124.390,PH08,PH08078
+2021-05-15,4271,vegetables and fruits,Tomatoes,114,KG,actual,Retail,13.130,2021,5,False,True,Nueva Vizcaya,Region II,Nueva Vizcaya,16.490,121.150,PH02,PH02050
+2021-05-15,4299,vegetables and fruits,Bananas (latundan),846,KG,actual,Retail,5.910,2021,5,False,True,Biliran,Region VIII,Biliran,11.560,124.390,PH08,PH08078
+2021-06-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,45.000,2021,6,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2021-06-15,4299,vegetables and fruits,Bananas (latundan),846,KG,actual,Retail,6.180,2021,6,False,True,Biliran,Region VIII,Biliran,11.560,124.390,PH08,PH08078
+2021-07-15,4285,vegetables and fruits,Squashes,340,KG,actual,Retail,93.130,2021,7,False,True,Romblon,Region IV-B,Romblon,12.580,122.270,PH17,PH17059
+2021-07-15,4299,vegetables and fruits,Bananas (latundan),846,KG,actual,Retail,6.180,2021,7,False,True,Biliran,Region VIII,Biliran,11.560,124.390,PH08,PH08078
+2021-08-15,4299,vegetables and fruits,Bananas (latundan),846,KG,actual,Retail,6.610,2021,8,False,True,Biliran,Region VIII,Biliran,11.560,124.390,PH08,PH08078
+2021-09-15,4361,vegetables and fruits,Water spinach,788,KG,actual,Retail,102.270,2021,9,False,True,Cebu,Region VII,Cebu,10.290,123.900,PH07,PH07022
+2021-09-15,4299,vegetables and fruits,Bananas (latundan),846,KG,actual,Retail,6.610,2021,9,False,True,Biliran,Region VIII,Biliran,11.560,124.390,PH08,PH08078
+2021-10-15,4353,vegetables and fruits,Tomatoes,114,KG,actual,Retail,14.410,2021,10,False,True,Benguet,Cordillera Administrative region,Benguet,16.450,120.590,PH14,PH14011
+2021-10-15,4361,vegetables and fruits,Water spinach,788,KG,actual,Retail,100.160,2021,10,False,True,Cebu,Region VII,Cebu,10.290,123.900,PH07,PH07022
+2021-10-15,4299,vegetables and fruits,Bananas (latundan),846,KG,actual,Retail,7.140,2021,10,False,True,Biliran,Region VIII,Biliran,11.560,124.390,PH08,PH08078
+2021-11-15,4353,vegetables and fruits,Tomatoes,114,KG,actual,Retail,17.140,2021,11,False,True,Benguet,Cordillera Administrative region,Benguet,16.450,120.590,PH14,PH14011
+2021-11-15,4361,vegetables and fruits,Sweet Potato leaves,853,KG,actual,Retail,90.300,2021,11,False,True,Cebu,Region VII,Cebu,10.290,123.900,PH07,PH07022
+2021-11-15,4361,vegetables and fruits,Water spinach,788,KG,actual,Retail,126.520,2021,11,False,True,Cebu,Region VII,Cebu,10.290,123.900,PH07,PH07022
+2021-11-15,4299,vegetables and fruits,Bananas (latundan),846,KG,actual,Retail,6.930,2021,11,False,True,Biliran,Region VIII,Biliran,11.560,124.390,PH08,PH08078
+2021-12-15,4353,vegetables and fruits,Tomatoes,114,KG,actual,Retail,15.510,2021,12,False,True,Benguet,Cordillera Administrative region,Benguet,16.450,120.590,PH14,PH14011
+2021-12-15,4361,vegetables and fruits,Sweet Potato leaves,853,KG,actual,Retail,89.170,2021,12,False,True,Cebu,Region VII,Cebu,10.290,123.900,PH07,PH07022
+2021-12-15,4361,vegetables and fruits,Water spinach,788,KG,actual,Retail,110.700,2021,12,False,True,Cebu,Region VII,Cebu,10.290,123.900,PH07,PH07022
+2021-12-15,4299,vegetables and fruits,Bananas (latundan),846,KG,actual,Retail,7.250,2021,12,False,True,Biliran,Region VIII,Biliran,11.560,124.390,PH08,PH08078
+2022-08-15,4271,vegetables and fruits,Cabbage,181,KG,actual,Retail,25.000,2022,8,False,True,Nueva Vizcaya,Region II,Nueva Vizcaya,16.490,121.150,PH02,PH02050
+2023-01-15,4327,vegetables and fruits,Onions (red),110,KG,actual,Retail,116.540,2023,1,False,True,Maguindanao,Autonomous region in Muslim Mindanao,Maguindanao,6.720,124.790,PH19,
+2023-02-15,4327,vegetables and fruits,Onions (red),110,KG,actual,Retail,116.540,2023,2,False,True,Maguindanao,Autonomous region in Muslim Mindanao,Maguindanao,6.720,124.790,PH19,
+2023-02-15,4267,vegetables and fruits,Tomatoes,114,KG,actual,Retail,21.880,2023,2,False,True,Ilocos Norte,Region I,Ilocos Norte,18.190,120.600,PH01,PH01028
+2023-02-15,4269,vegetables and fruits,Tomatoes,114,KG,actual,Retail,22.500,2023,2,False,True,La Union (Ilocos Region),Region I,La Union,16.620,120.310,PH01,PH01033
+2023-03-15,4329,vegetables and fruits,Tomatoes,114,KG,actual,Retail,187.470,2023,3,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2023-03-15,4267,vegetables and fruits,Tomatoes,114,KG,actual,Retail,20.000,2023,3,False,True,Ilocos Norte,Region I,Ilocos Norte,18.190,120.600,PH01,PH01028
+2023-04-15,4329,vegetables and fruits,Tomatoes,114,KG,actual,Retail,187.470,2023,4,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2023-05-15,4329,vegetables and fruits,Tomatoes,114,KG,actual,Retail,187.470,2023,5,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2023-05-15,4265,vegetables and fruits,Tomatoes,114,KG,actual,Retail,11.880,2023,5,False,True,Kalinga,Cordillera Administrative region,Kalinga,17.470,121.470,PH14,PH14032
+2023-06-15,4329,vegetables and fruits,Tomatoes,114,KG,actual,Retail,187.470,2023,6,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2023-06-15,4265,vegetables and fruits,Tomatoes,114,KG,actual,Retail,17.500,2023,6,False,True,Kalinga,Cordillera Administrative region,Kalinga,17.470,121.470,PH14,PH14032
+2023-06-15,4362,vegetables and fruits,Squashes,340,KG,actual,Retail,12.130,2023,6,False,True,South Cotabato,Region XII,South Cotabato,6.500,124.840,PH12,PH12063
+2023-08-15,4328,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,48.500,2023,8,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2023-08-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,50.000,2023,8,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2023-09-15,4328,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,49.630,2023,9,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2023-09-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,50.000,2023,9,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2023-10-15,4328,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,49.630,2023,10,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2023-10-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,50.000,2023,10,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2023-11-15,4328,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,50.000,2023,11,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2023-11-15,4328,vegetables and fruits,Squashes,340,KG,actual,Retail,15.130,2023,11,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2023-11-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,40.000,2023,11,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2023-12-15,4328,vegetables and fruits,Squashes,340,KG,actual,Retail,14.160,2023,12,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2023-12-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,40.000,2023,12,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2024-01-15,4328,vegetables and fruits,Squashes,340,KG,actual,Retail,13.630,2024,1,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2024-01-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,40.000,2024,1,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2024-02-15,4328,vegetables and fruits,Squashes,340,KG,actual,Retail,13.180,2024,2,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2024-02-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,40.000,2024,2,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2024-03-15,4328,vegetables and fruits,Squashes,340,KG,actual,Retail,13.060,2024,3,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2024-03-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,40.000,2024,3,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2024-04-15,4328,vegetables and fruits,Squashes,340,KG,actual,Retail,13.190,2024,4,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2024-04-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,40.000,2024,4,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2024-05-15,4328,vegetables and fruits,Squashes,340,KG,actual,Retail,13.380,2024,5,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2024-05-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,40.000,2024,5,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2024-06-15,4328,vegetables and fruits,Squashes,340,KG,actual,Retail,13.250,2024,6,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2024-06-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,40.000,2024,6,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2024-06-15,4283,vegetables and fruits,Ginger,712,KG,actual,Retail,63.130,2024,6,False,True,Occidental Mindoro,Region IV-B,Occidental Mindoro,13.230,120.590,PH17,PH17051
+2024-07-15,4328,vegetables and fruits,Squashes,340,KG,actual,Retail,13.890,2024,7,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2024-07-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,40.000,2024,7,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2024-07-15,4283,vegetables and fruits,Ginger,712,KG,actual,Retail,64.380,2024,7,False,True,Occidental Mindoro,Region IV-B,Occidental Mindoro,13.230,120.590,PH17,PH17051
+2024-08-15,4328,vegetables and fruits,Squashes,340,KG,actual,Retail,13.590,2024,8,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2024-08-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,40.000,2024,8,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2024-08-15,4262,vegetables and fruits,Mangoes (carabao),848,KG,actual,Retail,42.500,2024,8,False,True,Abra,Cordillera Administrative region,Abra,17.600,120.620,PH14,PH14001
+2024-09-15,4328,vegetables and fruits,Squashes,340,KG,actual,Retail,12.310,2024,9,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2024-09-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,40.000,2024,9,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2024-09-15,4262,vegetables and fruits,Mangoes (carabao),848,KG,actual,Retail,42.500,2024,9,False,True,Abra,Cordillera Administrative region,Abra,17.600,120.620,PH14,PH14001
+2024-10-15,4328,vegetables and fruits,Squashes,340,KG,actual,Retail,12.130,2024,10,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2024-10-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,40.000,2024,10,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2024-10-15,4262,vegetables and fruits,Mangoes (carabao),848,KG,actual,Retail,42.500,2024,10,False,True,Abra,Cordillera Administrative region,Abra,17.600,120.620,PH14,PH14001
+2024-11-15,4328,vegetables and fruits,Squashes,340,KG,actual,Retail,12.290,2024,11,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2024-11-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,40.000,2024,11,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2024-11-15,4262,vegetables and fruits,Mangoes (carabao),848,KG,actual,Retail,42.500,2024,11,False,True,Abra,Cordillera Administrative region,Abra,17.600,120.620,PH14,PH14001
+2024-12-15,4328,vegetables and fruits,Squashes,340,KG,actual,Retail,12.250,2024,12,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2024-12-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,42.500,2024,12,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2024-12-15,4262,vegetables and fruits,Mangoes (carabao),848,KG,actual,Retail,42.500,2024,12,False,True,Abra,Cordillera Administrative region,Abra,17.600,120.620,PH14,PH14001
+2025-01-15,4328,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,48.250,2025,1,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2025-01-15,4328,vegetables and fruits,Eggplants,434,KG,actual,Retail,32.880,2025,1,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2025-01-15,4328,vegetables and fruits,Squashes,340,KG,actual,Retail,12.250,2025,1,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2025-01-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,45.000,2025,1,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2025-02-15,4328,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,48.130,2025,2,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2025-02-15,4328,vegetables and fruits,Squashes,340,KG,actual,Retail,12.000,2025,2,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2025-02-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,45.000,2025,2,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2025-03-15,4328,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,47.500,2025,3,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2025-03-15,4328,vegetables and fruits,Squashes,340,KG,actual,Retail,12.000,2025,3,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2025-03-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,45.000,2025,3,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2025-03-15,4267,vegetables and fruits,Tomatoes,114,KG,actual,Retail,18.750,2025,3,False,True,Ilocos Norte,Region I,Ilocos Norte,18.190,120.600,PH01,PH01028
+2025-03-15,4356,vegetables and fruits,Tomatoes,114,KG,actual,Retail,20.630,2025,3,False,True,Nueva Ecija,Region III,Nueva Ecija,15.550,121.090,PH03,PH03049
+2025-04-15,4328,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,51.250,2025,4,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2025-04-15,4328,vegetables and fruits,Squashes,340,KG,actual,Retail,12.000,2025,4,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2025-04-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,45.000,2025,4,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2025-05-15,4328,vegetables and fruits,Squashes,340,KG,actual,Retail,12.130,2025,5,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2025-05-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,45.000,2025,5,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2025-05-15,4313,vegetables and fruits,Choko,851,KG,actual,Retail,14.380,2025,5,False,True,Davao de Oro,Region XI,Compostela Valley,7.600,125.970,PH11,PH11082
+2025-06-15,4328,vegetables and fruits,Squashes,340,KG,actual,Retail,12.000,2025,6,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2025-06-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,45.000,2025,6,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2025-07-15,4328,vegetables and fruits,Squashes,340,KG,actual,Retail,12.000,2025,7,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2025-07-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,45.000,2025,7,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2025-08-15,4328,vegetables and fruits,Eggplants,434,KG,actual,Retail,30.000,2025,8,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2025-08-15,4328,vegetables and fruits,Squashes,340,KG,actual,Retail,12.500,2025,8,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2025-08-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,45.000,2025,8,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2025-09-15,4328,vegetables and fruits,Squashes,340,KG,actual,Retail,12.500,2025,9,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2025-09-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,45.000,2025,9,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2025-09-15,4313,vegetables and fruits,Choko,851,KG,actual,Retail,18.440,2025,9,False,True,Davao de Oro,Region XI,Compostela Valley,7.600,125.970,PH11,PH11082
+2025-10-15,4328,vegetables and fruits,Eggplants,434,KG,actual,Retail,29.000,2025,10,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2025-10-15,4328,vegetables and fruits,Squashes,340,KG,actual,Retail,12.750,2025,10,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2025-10-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,45.000,2025,10,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2025-10-15,4313,vegetables and fruits,Choko,851,KG,actual,Retail,19.060,2025,10,False,True,Davao de Oro,Region XI,Compostela Valley,7.600,125.970,PH11,PH11082
+2025-11-15,4328,vegetables and fruits,Squashes,340,KG,actual,Retail,13.250,2025,11,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2025-11-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,45.000,2025,11,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2025-12-15,4326,vegetables and fruits,Choko,851,KG,actual,Retail,26.500,2025,12,False,True,Lanao del Sur,Autonomous region in Muslim Mindanao,Lanao del Sur,8.000,124.280,PH19,PH19036
+2025-12-15,4328,vegetables and fruits,Eggplants,434,KG,actual,Retail,30.750,2025,12,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2025-12-15,4328,vegetables and fruits,Squashes,340,KG,actual,Retail,13.500,2025,12,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2025-12-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,45.000,2025,12,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2025-12-15,4313,vegetables and fruits,Choko,851,KG,actual,Retail,18.940,2025,12,False,True,Davao de Oro,Region XI,Compostela Valley,7.600,125.970,PH11,PH11082
+2026-01-15,4328,vegetables and fruits,Eggplants,434,KG,actual,Retail,30.750,2026,1,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2026-01-15,4328,vegetables and fruits,Squashes,340,KG,actual,Retail,13.630,2026,1,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2026-01-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,45.000,2026,1,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2026-02-15,4328,vegetables and fruits,Squashes,340,KG,actual,Retail,13.630,2026,2,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2026-02-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,45.000,2026,2,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2026-02-15,4354,vegetables and fruits,Tomatoes,114,KG,actual,Retail,32.380,2026,2,False,True,Pangasinan,Region I,Pangasinan,16.020,120.230,PH01,PH01055
+2026-03-15,4328,vegetables and fruits,Squashes,340,KG,actual,Retail,13.880,2026,3,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2026-03-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,45.000,2026,3,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2026-03-15,4264,vegetables and fruits,Tomatoes,114,KG,actual,Retail,17.140,2026,3,False,True,Ifugao,Cordillera Administrative region,Ifugao,16.800,121.120,PH14,PH14027
+2026-03-15,4267,vegetables and fruits,Tomatoes,114,KG,actual,Retail,26.880,2026,3,False,True,Ilocos Norte,Region I,Ilocos Norte,18.190,120.600,PH01,PH01028
+2026-04-15,4328,vegetables and fruits,Squashes,340,KG,actual,Retail,14.560,2026,4,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2026-04-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,45.000,2026,4,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2026-04-15,4265,vegetables and fruits,Tomatoes,114,KG,actual,Retail,25.250,2026,4,False,True,Kalinga,Cordillera Administrative region,Kalinga,17.470,121.470,PH14,PH14032
+2026-05-15,4328,vegetables and fruits,Squashes,340,KG,actual,Retail,14.810,2026,5,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2026-05-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,45.000,2026,5,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2026-06-15,4328,vegetables and fruits,Squashes,340,KG,actual,Retail,15.130,2026,6,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2026-06-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,45.000,2026,6,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2026-07-15,4328,vegetables and fruits,Squashes,340,KG,actual,Retail,15.750,2026,7,False,True,Sulu,Autonomous region in Muslim Mindanao,Sulu,6.050,121.000,PH19,PH19066
+2026-07-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,45.000,2026,7,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2026-08-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,45.000,2026,8,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2026-08-15,4265,vegetables and fruits,Cabbage (chinese),843,KG,actual,Retail,35.880,2026,8,False,True,Kalinga,Cordillera Administrative region,Kalinga,17.470,121.470,PH14,PH14032
+2026-08-15,4314,vegetables and fruits,Ginger,712,KG,actual,Retail,40.440,2026,8,False,True,Davao del Norte,Region XI,Davao del Norte,7.450,125.800,PH11,PH11023
+2026-09-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,45.000,2026,9,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2026-09-15,4265,vegetables and fruits,Cabbage (chinese),843,KG,actual,Retail,36.880,2026,9,False,True,Kalinga,Cordillera Administrative region,Kalinga,17.470,121.470,PH14,PH14032
+2026-09-15,4314,vegetables and fruits,Ginger,712,KG,actual,Retail,33.000,2026,9,False,True,Davao del Norte,Region XI,Davao del Norte,7.450,125.800,PH11,PH11023
+2026-10-15,4329,"meat, fish and eggs",Anchovies,711,KG,actual,Retail,45.000,2026,10,False,True,Tawi-Tawi,Autonomous region in Muslim Mindanao,Tawi-Tawi,5.030,119.770,PH19,PH19070
+2026-10-15,4265,vegetables and fruits,Cabbage (chinese),843,KG,actual,Retail,39.380,2026,10,False,True,Kalinga,Cordillera Administrative region,Kalinga,17.470,121.470,PH14,PH14032
+2026-10-15,4314,vegetables and fruits,Ginger,712,KG,actual,Retail,28.190,2026,10,False,True,Davao del Norte,Region XI,Davao del Norte,7.450,125.800,PH11,PH11023
+2020-05-15,4351,vegetables and fruits,Bananas (latundan),846,KG,aggregate,Retail,16.250,2020,5,True,True,Cotabato City,Autonomous region in Muslim Mindanao,Maguindanao,7.190,124.240,PH19,
+2020-05-15,4348,vegetables and fruits,Calamansi,847,KG,aggregate,Retail,11.250,2020,5,True,True,Cagayan de Oro City,Region X,Misamis Oriental,8.480,124.650,PH10,PH10043
+2020-06-15,4351,vegetables and fruits,Bananas (latundan),846,KG,aggregate,Retail,13.770,2020,6,True,True,Cotabato City,Autonomous region in Muslim Mindanao,Maguindanao,7.190,124.240,PH19,
+2020-06-15,170,vegetables and fruits,Tomatoes,114,KG,aggregate,Retail,13.830,2020,6,True,True,Tuguegarao City,Region II,Cagayan,17.610,121.730,PH02,PH02015
+2020-06-15,4348,vegetables and fruits,Calamansi,847,KG,aggregate,Retail,10.000,2020,6,True,True,Cagayan de Oro City,Region X,Misamis Oriental,8.480,124.650,PH10,PH10043
+2020-07-15,4351,vegetables and fruits,Bananas (latundan),846,KG,aggregate,Retail,13.710,2020,7,True,True,Cotabato City,Autonomous region in Muslim Mindanao,Maguindanao,7.190,124.240,PH19,
+2020-07-15,4348,vegetables and fruits,Calamansi,847,KG,aggregate,Retail,10.000,2020,7,True,True,Cagayan de Oro City,Region X,Misamis Oriental,8.480,124.650,PH10,PH10043
+2020-08-15,4351,vegetables and fruits,Bananas (latundan),846,KG,aggregate,Retail,14.880,2020,8,True,True,Cotabato City,Autonomous region in Muslim Mindanao,Maguindanao,7.190,124.240,PH19,
+2020-08-15,4348,vegetables and fruits,Calamansi,847,KG,aggregate,Retail,10.000,2020,8,True,True,Cagayan de Oro City,Region X,Misamis Oriental,8.480,124.650,PH10,PH10043
+2020-10-15,170,vegetables and fruits,Cabbage,181,KG,aggregate,Retail,17.280,2020,10,True,True,Tuguegarao City,Region II,Cagayan,17.610,121.730,PH02,PH02015
+2020-10-15,170,vegetables and fruits,Cabbage (chinese),843,KG,aggregate,Retail,20.330,2020,10,True,True,Tuguegarao City,Region II,Cagayan,17.610,121.730,PH02,PH02015
+2020-10-15,4348,vegetables and fruits,Calamansi,847,KG,aggregate,Retail,10.000,2020,10,True,True,Cagayan de Oro City,Region X,Misamis Oriental,8.480,124.650,PH10,PH10043
+2020-11-15,170,oil and fats,Oil (cooking),82,750 ML,aggregate,Retail,19.600,2020,11,True,True,Tuguegarao City,Region II,Cagayan,17.610,121.730,PH02,PH02015
+2020-11-15,4348,vegetables and fruits,Calamansi,847,KG,aggregate,Retail,10.000,2020,11,True,True,Cagayan de Oro City,Region X,Misamis Oriental,8.480,124.650,PH10,PH10043
+2020-12-15,170,oil and fats,Oil (cooking),82,750 ML,aggregate,Retail,19.600,2020,12,True,True,Tuguegarao City,Region II,Cagayan,17.610,121.730,PH02,PH02015
+2020-12-15,4345,oil and fats,Oil (cooking),82,750 ML,aggregate,Retail,18.290,2020,12,True,True,Batangas City,Region IV-A,Batangas,13.760,121.060,PH04,PH04010
+2020-12-15,4348,vegetables and fruits,Calamansi,847,KG,aggregate,Retail,10.000,2020,12,True,True,Cagayan de Oro City,Region X,Misamis Oriental,8.480,124.650,PH10,PH10043
+2021-01-15,4351,vegetables and fruits,Bananas (latundan),846,KG,aggregate,Retail,15.820,2021,1,True,True,Cotabato City,Autonomous region in Muslim Mindanao,Maguindanao,7.190,124.240,PH19,
+2021-01-15,170,oil and fats,Oil (cooking),82,750 ML,aggregate,Retail,19.600,2021,1,True,True,Tuguegarao City,Region II,Cagayan,17.610,121.730,PH02,PH02015
+2021-01-15,4345,oil and fats,Oil (cooking),82,750 ML,aggregate,Retail,18.400,2021,1,True,True,Batangas City,Region IV-A,Batangas,13.760,121.060,PH04,PH04010
+2021-01-15,4348,vegetables and fruits,Calamansi,847,KG,aggregate,Retail,10.000,2021,1,True,True,Cagayan de Oro City,Region X,Misamis Oriental,8.480,124.650,PH10,PH10043
+2021-02-15,4351,vegetables and fruits,Bananas (latundan),846,KG,aggregate,Retail,15.400,2021,2,True,True,Cotabato City,Autonomous region in Muslim Mindanao,Maguindanao,7.190,124.240,PH19,
