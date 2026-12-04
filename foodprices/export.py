@@ -9,6 +9,8 @@ import plotly
 
 from .analysis import FOOD, STAPLES, retail
 from .integration import REGION_NAMES
+from .numeric import inflation_uncertainty
+from .quality import cleaning_evidence, integration_checks
 
 SHAPE_CODES = {  # geoBoundaries shapeISO -> OCHA/PSA adm1 P-code
     "PH-00": "PH13", "PH-01": "PH01", "PH-02": "PH02", "PH-03": "PH03", "PH-40": "PH04",
@@ -27,10 +29,12 @@ def records(df):
 
 
 def values(series):
+    """Rounded floats, with None for blanks."""
     return [None if pd.isna(v) else round(float(v), 3) for v in series]
 
 
 def _area(ring):
+    """Area of a closed polygon ring (shoelace formula)."""
     return abs(sum(a[0] * b[1] - b[0] * a[1] for a, b in zip(ring, ring[1:]))) / 2
 
 
@@ -82,6 +86,7 @@ def market_series(prices, market_index):
 
 
 def site_data(data, results):
+    """Everything the website needs, as plain JSON-ready objects."""
     prices, markets = data["prices"], data["markets"]
     shapes = region_shapes(data["shapes"])
     region_index = {r["pcode"]: i for i, r in enumerate(shapes["regions"])}
@@ -138,6 +143,7 @@ def site_data(data, results):
 
 
 def write_site(data, results, site_dir):
+    """Write the website data file and copy the bundled chart library."""
     site_dir = Path(site_dir)
     (site_dir / "vendor").mkdir(parents=True, exist_ok=True)
     body = json.dumps(site_data(data, results), separators=(",", ":"), allow_nan=False)
@@ -147,6 +153,7 @@ def write_site(data, results, site_dir):
 
 
 def write_tables(data, results, out_dir):
+    """Write every result and evidence table as CSV."""
     out_dir = Path(out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     prices, markets = data["prices"], data["markets"]
@@ -166,6 +173,9 @@ def write_tables(data, results, out_dir):
         "q3_excluded_foods": q3["excluded"],
         "markets_with_pcodes": markets,
         "price_spikes": prices[prices["is_spike"]],
+        "cleaning_before_after": cleaning_evidence(data["raw"], prices),
+        "integration_checks": integration_checks(data["raw"], data["raw_markets"], prices, markets, data["adm1"]),
+        "q3_uncertainty": inflation_uncertainty(prices, q3["foods"]),
     }
     for name, table in tables.items():
         table.to_csv(out_dir / f"{name}.csv", index=False, float_format="%.3f")

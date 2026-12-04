@@ -48,6 +48,9 @@ def test_intact_cache_needs_no_network(tmp_path):
     (lambda d: pd.concat([d, d]), "duplicate"),
     (lambda d: d.assign(date="not a date"), "date"),
     (lambda d: d.assign(pricetype="Barter"), "pricetype"),
+    (lambda d: d.assign(market_id="north"), "market_id"),
+    (lambda d: d.assign(commodity_id=80.5), "commodity_id"),
+    (lambda d: d.assign(latitude="up"), "latitude"),
 ])
 def test_bad_input_is_rejected(bad, message):
     with pytest.raises(ValidationError, match=message):

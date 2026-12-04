@@ -1,0 +1,47 @@
+commodity,unit,markets,change_pct,low_pct,high_pct
+"Beans (green, fresh)",KG,36,53.529,43.518,67.025
+Carrots,KG,71,48.688,44.218,55.225
+Beans (string),KG,38,47.575,38.250,49.895
+Tomatoes,KG,70,42.320,38.217,49.896
+Cabbage (chinese),KG,24,41.562,32.198,52.663
+Choko,KG,51,41.236,33.503,48.628
+Ginger,KG,45,37.401,31.536,50.727
+Bananas (lakatan),KG,55,35.824,31.528,40.073
+Bottle gourd,KG,26,33.728,25.586,47.062
+Pineapples,KG,12,33.055,10.134,55.955
+Eggs,Unit,65,31.636,27.662,35.287
+Eggplants,KG,77,30.777,27.173,39.669
+Maize (yellow),KG,11,29.214,12.633,78.358
+Groundnuts (unshelled),KG,11,29.144,19.178,42.757
+Coconut,KG,70,28.725,24.527,32.478
+Meat (beef),KG,59,27.049,23.171,31.112
+Eggs (duck),Unit,12,26.961,17.855,44.895
+"Meat (beef, chops with bones)",KG,70,26.378,22.260,30.452
+Bitter melon,KG,73,26.370,17.846,36.367
+Onions (red),KG,59,26.238,22.098,29.355
+Fish (roundscad),KG,69,24.113,19.398,26.177
+Squashes,KG,62,23.650,12.878,27.129
+Fish (milkfish),KG,73,23.624,21.073,26.392
+Meat (pork),KG,65,23.597,16.677,29.475
+Calamansi,KG,38,23.290,13.045,31.182
+Fish (tilapia),KG,67,22.966,19.604,25.164
+Garlic,KG,36,22.882,16.433,28.886
+"Meat (chicken, whole)",KG,61,22.739,21.000,25.060
+"Meat (pork, with bones)",KG,70,22.375,17.349,29.458
+Fish (redbelly yellowtail fusilier),KG,22,20.206,16.321,26.556
+Mandarins,KG,11,19.959,13.981,65.152
+Fish (threadfin bream),KG,14,19.751,9.705,28.683
+Bananas (latundan),KG,42,19.244,13.065,25.455
+Fish (slipmouth),KG,20,18.250,8.143,25.702
+Crab,KG,49,18.183,11.764,22.947
+Groundnuts (shelled),KG,38,17.695,15.413,24.654
+Semolina (white),KG,10,16.232,2.763,30.152
+Cabbage,KG,70,15.373,5.940,19.886
+Mangoes (carabao),KG,46,14.123,11.111,22.397
+Rice (well milled),KG,76,14.058,12.625,16.521
+Rice (special),KG,75,13.414,10.619,16.412
+"Rice (regular, milled)",KG,79,12.057,10.444,14.448
+Anchovies,KG,61,11.583,5.730,17.071
+Shrimp (tiger),KG,53,10.492,2.576,16.998
+Beans (mung),KG,52,8.637,6.578,13.124
+Bananas (saba),KG,16,7.452,0.365,21.830

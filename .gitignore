@@ -225,3 +225,6 @@ inspection_output_full_file.txt
 outputs/clean_prices.csv.gz
 data/raw/part-*
 data/raw/wfp_food_prices_phl.csv
+.DS_Store
+# Hand-over archives
+*.zip

@@ -21,6 +21,7 @@ def _require(df, columns, label):
 
 
 def validate_prices(df):
+    """Check columns, types and values of the price table; raise ValidationError listing every problem."""
     _require(df, PRICE_COLUMNS, "prices")
     problems = []
     if df.empty:
@@ -30,6 +31,13 @@ def validate_prices(df):
         problems.append(f"empty values in {nulls[nulls > 0].to_dict()}")
     if pd.to_datetime(df["date"], format="%Y-%m-%d", errors="coerce").isna().any():
         problems.append("unreadable date values")
+    for column in ("market_id", "commodity_id"):
+        number = pd.to_numeric(df[column], errors="coerce")
+        if not (number % 1 == 0).all():
+            problems.append(f"{column} must be a whole number")
+    for column in ("latitude", "longitude"):
+        if (pd.to_numeric(df[column], errors="coerce").isna() & df[column].notna()).any():
+            problems.append(f"{column} must be a number")
     price = pd.to_numeric(df["price"], errors="coerce")
     if not (price > 0).all():
         problems.append("price must be a positive number")
@@ -45,6 +53,7 @@ def validate_prices(df):
 
 
 def validate_markets(mk):
+    """Check the market list: required columns, unique market_id, Philippines only."""
     _require(mk, MARKET_COLUMNS, "markets")
     if mk["market_id"].isna().any() or mk["market_id"].duplicated().any():
         raise ValidationError("markets: market_id must be present and unique")

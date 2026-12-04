@@ -121,7 +121,7 @@
         showTip(describe(i), box.right, box.top);
       });
       node.addEventListener("blur", hideTip);
-      if (onPick) {
+      if (onPick && !missing(values[i])) {
         node.setAttribute("role", "button");
         node.addEventListener("click", () => onPick(i));
         node.addEventListener("keydown", (e) => {
@@ -257,6 +257,82 @@
   let picks = [{ region: regionIndex("PH13"), slot: 0 }, { region: regionIndex("PH11"), slot: 1 }];
   const picked = () => picks.map((p) => p.region);
 
+  /* the requested selection; compare() moves it to the nearest valid one if needed */
+  const wanted = { food: D.foods.findIndex((f) => f.name === "Rice (regular, milled)"), a: "2021,year", b: "2025,year" };
+  const availabilities = new Map();
+  const availabilityOf = (i) => {
+    if (!availabilities.has(i)) availabilities.set(i, C.availability(D.foods[i]));
+    return availabilities.get(i);
+  };
+  const partsOf = (key) => key.split(",");
+  const periodOf = (key) => C.period(Number(partsOf(key)[0]), partsOf(key)[1]);
+  const keyName = (key) => periodName(...partsOf(key));
+  const partLabel = (part) => (part === "year" ? "Full year" : part === "h1" ? "Jan–Jun" : MONTHS[part - 1]);
+
+  function fillSelect(select, options, value) {
+    select.replaceChildren(...options.map(([v, text]) => el("option", { value: v, text })));
+    select.value = value;
+  }
+
+  function fillPeriod(side, keys, current) {
+    const [year, part] = partsOf(current);
+    const years = [...new Set(keys.map((k) => partsOf(k)[0]))];
+    fillSelect($(side + "-year"), years.map((y) => [y, y]), year);
+    fillSelect($(side + "-part"), keys.map(partsOf).filter(([y]) => y === year).map(([, p]) => [p, partLabel(p)]), part);
+  }
+
+  /* make food, A and B valid, refresh every control, and return a note for each thing that had to move */
+  function reconcile(matched) {
+    const notes = [];
+    const valid = D.foods.map((_, i) => i).filter((i) => C.selectable(availabilityOf(i), matched).length);
+    if (!valid.includes(wanted.food)) {
+      const category = D.foods[wanted.food].category;
+      const rank = (i) => (D.foods[i].category === category ? 0 : D.foods.length) + Math.abs(i - wanted.food);
+      const old = wanted.food;
+      wanted.food = valid.reduce((best, i) => (rank(i) < rank(best) ? i : best));
+      notes.push(`${foodLabel(D.foods[old])} has no valid comparison here, so the food is now ${foodLabel(D.foods[wanted.food])}.`);
+    }
+    const groups = {};
+    valid.forEach((i) => {
+      const f = D.foods[i];
+      groups[f.category] = groups[f.category] || el("optgroup", { label: f.category });
+      groups[f.category].append(el("option", { value: i, text: foodLabel(f) }));
+    });
+    $("food").replaceChildren(...Object.values(groups));
+    $("food").value = wanted.food;
+
+    const av = availabilityOf(wanted.food);
+    const move = (side, label, keys) => {
+      if (!keys.includes(wanted[side])) {
+        const next = C.nearest(keys, wanted[side]);
+        notes.push(`Period ${label}: ${keyName(wanted[side])} is not available, so it is now ${keyName(next)}.`);
+        wanted[side] = next;
+      }
+      fillPeriod(side, keys, wanted[side]);
+    };
+    move("a", "A", C.selectable(av, matched));
+    move("b", "B", C.partners(av, wanted.a, matched));
+
+    document.querySelectorAll("[data-preset]").forEach((button) => {
+      const [ay, ap, by, bp] = button.dataset.preset.split(",");
+      const a = `${ay},${ap}`, b = `${by},${bp}`;
+      button.disabled = !C.partners(av, a, matched).includes(b);
+      button.setAttribute("aria-pressed", String(a === wanted.a && b === wanted.b));
+    });
+    return notes;
+  }
+
+  /* the user picked a year: keep their part of the year if it is valid there, else the nearest one */
+  function pickYear(side) {
+    const av = availabilityOf(wanted.food), matched = $("matched").checked;
+    const keys = side === "a" ? C.selectable(av, matched) : C.partners(av, wanted.a, matched);
+    const year = $(side + "-year").value;
+    const want = `${year},${partsOf(wanted[side])[1]}`;
+    const next = C.nearest(keys.filter((k) => partsOf(k)[0] === year), want);
+    wanted[side] = next;
+    compare(next === want ? [] : [`${keyName(want)} is not available, so period ${side.toUpperCase()} is now ${keyName(next)}.`]);
+  }
+
   function togglePick(region) {
     if (picked().includes(region)) picks = picks.filter((p) => p.region !== region);
     else if (picks.length < SERIES.length) {
@@ -272,24 +348,13 @@
   }
 
   function fillControls() {
-    const groups = {};
-    D.foods.forEach((f, i) => {
-      groups[f.category] = groups[f.category] || el("optgroup", { label: f.category });
-      groups[f.category].append(el("option", { value: i, text: foodLabel(f) }));
-    });
-    $("food").append(...Object.values(groups));
-    $("food").value = D.foods.findIndex((f) => f.name === "Rice (regular, milled)");
+    $("food").addEventListener("change", () => { wanted.food = Number($("food").value); compare(); });
     ["a", "b"].forEach((side) => {
-      for (let y = D.meta.base_year; y <= LAST_YEAR; y++) $(side + "-year").append(el("option", { value: y, text: y }));
-      [["year", "Full year"], ["h1", "Jan–Jun"], ...MONTHS.map((m, i) => [i + 1, m])]
-        .forEach(([v, t]) => $(side + "-part").append(el("option", { value: v, text: t })));
+      $(side + "-year").addEventListener("change", () => pickYear(side));
+      $(side + "-part").addEventListener("change", () => { wanted[side] = `${$(side + "-year").value},${$(side + "-part").value}`; compare(); });
     });
-    $("a-year").value = 2021;
-    $("b-year").value = 2025;
-    $("add-region").append(el("option", { value: "", text: "Choose…" }), ...D.regions.map((r, i) => el("option", { value: i, text: r.name })));
-    $("controls").addEventListener("change", compare);
+    ["matched", "map-mode", "step"].forEach((id) => $(id).addEventListener("change", () => compare()));
     $("controls").addEventListener("submit", (e) => e.preventDefault());
-    $("step").addEventListener("change", compare);
     $("add-region").addEventListener("change", (e) => {
       const i = e.target.value;
       e.target.value = "";
@@ -297,7 +362,7 @@
     });
     document.querySelectorAll("[data-preset]").forEach((button) => button.addEventListener("click", () => {
       const [ay, ap, by, bp] = button.dataset.preset.split(",");
-      $("a-year").value = ay; $("a-part").value = ap; $("b-year").value = by; $("b-part").value = bp;
+      wanted.a = `${ay},${ap}`; wanted.b = `${by},${bp}`;
       compare();
     }));
   }
@@ -308,15 +373,21 @@
     return Number(year) === LAST_YEAR && LAST_MONTH < 12 ? `${year} (Jan–${MONTHS[LAST_MONTH - 1]})` : String(year);
   }
 
-  function compare() {
+  function compare(extraNotes = []) {
     hideTip();
-    const food = D.foods[$("food").value];
-    const [ay, ap, by, bp] = ["a-year", "a-part", "b-year", "b-part"].map((id) => $(id).value);
     const matched = $("matched").checked;
-    const result = C.compare(food, D.markets, N, C.period(Number(ay), ap), C.period(Number(by), bp), matched);
-    const nameA = periodName(ay, ap), nameB = periodName(by, bp);
-    document.querySelectorAll("[data-preset]").forEach((button) =>
-      button.setAttribute("aria-pressed", String(button.dataset.preset === [ay, ap, by, bp].join(","))));
+    const notes = [...extraNotes, ...reconcile(matched)];
+    const food = D.foods[wanted.food];
+    const result = C.compare(food, D.markets, N, periodOf(wanted.a), periodOf(wanted.b), matched);
+    const nameA = keyName(wanted.a), nameB = keyName(wanted.b);
+    /* only regions with a value in both periods are offered or coloured */
+    const both = result.regions.map((r) => !missing(r.a) && !missing(r.b));
+    const dropped = picks.filter((p) => !both[p.region]).map((p) => D.regions[p.region].name);
+    picks = picks.filter((p) => both[p.region]);
+    if (dropped.length) notes.push(`Removed from the chart, no data in both periods: ${dropped.join(", ")}.`);
+    $("adjusted").textContent = notes.join(" ");
+    $("adjusted").hidden = !notes.length;
+    fillSelect($("add-region"), [["", "Choose…"], ...D.regions.map((r, i) => [i, r.name]).filter(([i]) => both[i])], "");
     const nat = result.national;
     const used = matched ? nat.n : Math.min(nat.na, nat.nb);
 
@@ -335,12 +406,12 @@
 
     const mode = $("map-mode").value;
     const relative = (v, base) => (missing(v) || missing(base) ? null : 100 * (v / base - 1));
-    const side = (key) => result.regions.map((r) => (mode === "price" ? r[key] : relative(r[key], nat[key])));
+    const side = (key) => result.regions.map((r, i) => (!both[i] ? null : mode === "price" ? r[key] : relative(r[key], nat[key])));
     const mapA = side("a"), mapB = side("b");
     const shared = scaleFor([...mapA, ...mapB], mode === "price" ? "magnitude" : "diverging", mode === "price" ? peso : signed);
     const describe = (period, key, countKey) => (i) => {
       const r = result.regions[i];
-      if (missing(r[key])) return `${D.regions[i].name}\n${period}: no data`;
+      if (!both[i]) return `${D.regions[i].name}\nNo comparison: needs data in both periods`;
       return `${D.regions[i].name}\n${period}: ${peso(r[key])}\n${signed(relative(r[key], nat[key]))} from all-region median\n${r[countKey]} market(s)`;
     };
     $("map-a-title").textContent = `A · ${nameA}`;
@@ -361,24 +432,28 @@
     const step = $("step").value;
     const years = [D.meta.base_year, LAST_YEAR];
     const national = C.series(food, D.markets, N, null, step, ...years);
-    const traces = [line("Median of reporting regions", national.x, national.y, INK, { line: { color: INK, width: 2, dash: "dot" }, mode: "lines" })];
+    const traces = [line("Median of reporting regions", national.x, national.y, INK, { line: { color: INK, width: 2, dash: "dot" }, customdata: national.n })];
     picks.forEach((p) => {
       const s = C.series(food, D.markets, N, p.region, step, ...years);
       traces.push(line(D.regions[p.region].name, s.x, s.y, SERIES[p.slot], { customdata: s.n }));
     });
+    /* show only the span that has data; markers keep a lone period between two gaps visible */
+    const have = national.y.map((v, i) => (missing(v) ? -1 : i)).filter((i) => i >= 0);
+    const span = have.length ? [have[0], have[have.length - 1] + 1] : [0, 0];
     traces.forEach((t, i) => {
-      t.mode = step === "month" ? "lines" : t.mode;
+      ["x", "y", "customdata"].forEach((k) => { t[k] = t[k].slice(...span); });
+      if (step === "month") t.marker = { color: t.line.color, size: 4 };
       t.hovertemplate = i === 0 ? "₱%{y:.2f}" : "₱%{y:.2f} · %{customdata} market(s)";
     });
-    $("series-title").textContent = `${foodLabel(food)}, PHP, ${step === "year" ? "annual" : "monthly"} regional median`;
-    const have = national.x.filter((_, i) => !missing(national.y[i]));
+    $("series-title").textContent = `${foodLabel(food)}, PHP, ${step === "year" ? "annual" : "monthly"} regional median` +
+      (have.length ? "" : " · no full year has enough months; choose Monthly");
     plot("series", traces, {
       hovermode: "x unified",
-      xaxis: axis(step === "year" ? { type: "category", range: [national.x.indexOf(have[0]) - 0.5, national.x.length - 0.5] } : { type: "date" }),
+      xaxis: axis(step === "year" ? { type: "category", categoryorder: "array", categoryarray: traces[0].x } : { type: "date" }),
       yaxis: axis({ title: { text: "PHP (nominal)" } }),
     });
 
-    const rows = result.regions.map((r, i) => Object.assign({ i, name: D.regions[i].name }, r));
+    const rows = result.regions.map((r, i) => Object.assign({ i, name: D.regions[i].name }, r)).filter((r) => both[r.i]);
     table("region-table", [
       ["Region", (r) => r.name],
       [`A: ${nameA}`, (r) => r.a, peso],
@@ -389,6 +464,7 @@
       ["A vs all-region median", (r) => relative(r.a, nat.a), (v) => signed(v)],
       ["B vs all-region median", (r) => relative(r.b, nat.b), (v) => signed(v)],
     ], rows, { sort: { col: 5, dir: -1 }, onRow: (r) => togglePick(r.i) });
+    if (!rows.length) $("region-table").replaceChildren(el("caption", { text: "No region has data in both periods." }));
   }
 
   /* ---------- Q1 ---------- */

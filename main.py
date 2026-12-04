@@ -1,5 +1,7 @@
 """Run the whole pipeline:  python main.py   (add --refresh to fetch the latest WFP files)."""
 import argparse
+import logging
+import sys
 
 from foodprices.export import write_site, write_tables
 from foodprices.integration import REGION_NAMES
@@ -7,13 +9,29 @@ from foodprices.pipeline import RAW, ROOT, analyze, load
 from foodprices.visualization import save_charts
 
 
+log = logging.getLogger("foodprices.main")
+
+
+def setup_logging(log_file):
+    """Send progress messages to the screen and to a log file."""
+    log_file.parent.mkdir(parents=True, exist_ok=True)
+    logging.basicConfig(level=logging.INFO, format="%(asctime)s %(levelname)s %(name)s: %(message)s", force=True,
+                        handlers=[logging.StreamHandler(), logging.FileHandler(log_file, mode="w", encoding="utf-8")])
+
+
 def main(argv=None):
+    """Run the pipeline. Returns 1 and logs the reason if an input is rejected."""
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--refresh", action="store_true", help="download the latest source files")
     parser.add_argument("--no-charts", action="store_true", help="skip the PNG charts")
     args = parser.parse_args(argv)
 
-    data = load(RAW, refresh=args.refresh)
+    setup_logging(ROOT / "outputs" / "run.log")
+    try:
+        data = load(RAW, refresh=args.refresh)
+    except (ValueError, RuntimeError) as error:
+        log.error("run stopped: %s", error)
+        return 1
     results = analyze(data["prices"])
     write_tables(data, results, ROOT / "outputs")
     write_site(data, results, ROOT / "site")
@@ -38,4 +56,4 @@ def main(argv=None):
 
 
 if __name__ == "__main__":
-    main()
+    sys.exit(main())
