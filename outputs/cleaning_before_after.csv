@@ -1,0 +1,11 @@
+check,before,after,decision
+rows,247458,247458,Nothing is deleted.
+type of the date column,str,datetime64[us],"Text dates become real dates, then year and month."
+empty values in key columns,0,0,Checked; validation stops on any.
+duplicate key rows,0,0,Checked; validation stops on any.
+text cells with extra spaces,0,0,Trimmed as a safeguard.
+"combined 'actual,aggregate' text",692,0,After = combined rows still unrecognised.
+rows marked aggregate,5007,5699,An exact match misses the combined text; the flag catches both.
+rows flagged as price spikes,0,324,Over 3x or under 1/3 of the same-month median. Flagged and kept.
+US-dollar and currency columns,2,0,All analysis is in pesos.
+total of all prices,32718926.59,32718926.59,Prices are not altered.

@@ -1,0 +1,7 @@
+check,before,after,passed,note
+price rows,247458.000,247458.000,True,Row count is unchanged by the join.
+total of all prices,32718926.590,32718926.590,True,No value is duplicated or lost.
+market_id is unique in the market list,132.000,132.000,True,Many price rows to one market.
+price rows without a market,0.000,0.000,True,An orphan stops the run.
+markets whose region name matches the gazetteer,0.000,132.000,True,Before = exact spelling only. After = names normalised and aliased.
+priced markets with a province code,108.000,104.000,True,Unmatched provinces keep their region code.
