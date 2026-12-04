@@ -11,10 +11,12 @@ FOOD = ["commodity", "unit"]
 
 
 def retail(df):
+    """Keep retail prices only."""
     return df[df["pricetype"] == "Retail"]
 
 
 def coverage(df):
+    """Rows, markets and foods reported in each year."""
     return df.groupby("year").agg(rows=("price", "size"), markets=("market_id", "nunique"),
                                   foods=("commodity", "nunique"))
 
@@ -95,10 +97,16 @@ def region_comparison(df, staples=STAPLES, start=2020, min_changes=24):
     return {"summary": summary.sort_values("level_pct", ascending=False).reset_index(), "by_food": by_food}
 
 
-def _matched_change(d, y0, y1, min_months):
+def matched_ratios(d, y0, y1, min_months=6):
+    """Price in y1 divided by price in y0, per food, unit and market with enough months in both years."""
     mean, _ = _annual(d, [*FOOD, "market_id"], min_months)
     wide = mean.unstack("year").reindex(columns=[y0, y1]).dropna()
-    ratio = (wide[y1] / wide[y0]).groupby(FOOD)
+    return wide[y1] / wide[y0]
+
+
+def _matched_change(d, y0, y1, min_months):
+    """Median market change per food, and how many markets it rests on."""
+    ratio = matched_ratios(d, y0, y1, min_months).groupby(FOOD)
     return pd.DataFrame({"change_pct": 100 * (ratio.median() - 1), "markets": ratio.size()})
 
 
