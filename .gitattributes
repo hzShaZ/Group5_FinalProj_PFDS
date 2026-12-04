@@ -1,0 +1,4 @@
+# Locked source files: never convert line endings, or the checksums in manifest.json stop matching.
+data/raw/* binary
+# Third-party bundle copied byte for byte from the installed plotly package.
+site/vendor/* binary
