@@ -68,12 +68,12 @@ Other commands:
 
 | Purpose | Command |
 |---|---|
+| Open the website | double-click `site/index.html` (works offline) |
 | Live error-handling check | `python -m foodprices.demo_checks` |
 | Performance comparison | `python -m foodprices.benchmark` |
 | Re-run the notebook | `python -m nbconvert --to notebook --execute --inplace analysis.ipynb` |
 | Export the notebook | `python -m nbconvert --to html analysis.ipynb` |
 | Website tests | `node --test tests/site_core.test.js` |
-| Open the website | double-click `site/index.html` (works offline) |
 
 ## Output locations
 
