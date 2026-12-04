@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Philippine Food Prices, 2000–2026 · Group 5</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="#overview"><i aria-hidden="true"></i>PH Food Prices</a>
+      <nav aria-label="Sections">
+        <a href="#overview">Overview</a>
+        <a href="#compare">Compare</a>
+        <a href="#rice">Q1 · Rice trend</a>
+        <a href="#regions">Q2 · Regions</a>
+        <a href="#inflation">Q3 · Inflation</a>
+        <a href="#method">Data &amp; method</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap" tabindex="-1">
+    <noscript><p class="note">This page needs JavaScript. The same results are in the <code>outputs/</code> folder.</p></noscript>
+    <p id="load-error" class="note" hidden>Data did not load. Run <code>python main.py</code>, then reopen this page.</p>
+
+    <section id="overview" class="tab">
+      <div class="splash">
+        <p class="eyebrow">Group 5 · WFP market data · <span id="range"></span></p>
+        <h1>Food prices, compared fairly.</h1>
+        <p class="sub">Each market is measured against itself first, so new markets joining the network cannot fake a price change.</p>
+        <div class="cta">
+          <a class="btn solid" href="#compare">Compare regions</a>
+          <a class="btn" href="#method">How it works</a>
+        </div>
+        <div id="hero-art" aria-hidden="true"></div>
+      </div>
+      <dl id="facts" class="facts"></dl>
+      <div id="answers" class="answers"></div>
+      <h2>Why a plain average would mislead</h2>
+      <p>The reporting network grew sharply. A simple average over all rows mixes price change with a change in
+        which places are being measured.</p>
+      <figure class="card">
+        <figcaption>Markets reporting each year</figcaption>
+        <div id="coverage-overview" class="plot short"></div>
+      </figure>
+    </section>
+
+    <section id="compare" class="tab">
+      <p class="eyebrow">Explorer</p>
+      <h1>Compare any food, place and time.</h1>
+      <form id="controls" class="controls">
+        <label>Food <select id="food"></select></label>
+        <fieldset><legend>Period A</legend>
+          <select id="a-year" aria-label="Period A year"></select>
+          <select id="a-part" aria-label="Period A part of year"></select>
+        </fieldset>
+        <fieldset><legend>Period B</legend>
+          <select id="b-year" aria-label="Period B year"></select>
+          <select id="b-part" aria-label="Period B part of year"></select>
+        </fieldset>
+        <label>Maps A and B show
+          <select id="map-mode">
+            <option value="price">Price (PHP)</option>
+            <option value="relative">% from all-region median</option>
+          </select>
+        </label>
+        <label class="check"><input type="checkbox" id="matched" checked> Only markets present in both periods</label>
+      </form>
+      <div class="presets" role="group" aria-label="Quick comparisons">
+        <span>Quick:</span>
+        <button type="button" data-preset="2021,year,2025,year">2021 vs 2025</button>
+        <button type="button" data-preset="2024,year,2025,year">2024 vs 2025</button>
+        <button type="button" data-preset="2025,h1,2026,h1">Jan–Jun 2025 vs 2026</button>
+        <button type="button" data-preset="2000,h1,2026,h1">Jan–Jun 2000 vs 2026</button>
+      </div>
+      <p id="compare-warning" class="note" hidden></p>
+      <div id="summary" class="stats" aria-live="polite"></div>
+      <div class="maps">
+        <figure class="card"><figcaption id="map-a-title"></figcaption><div id="map-a"></div></figure>
+        <figure class="card"><figcaption id="map-b-title"></figcaption><div id="map-b"></div></figure>
+        <figure class="card"><figcaption>Change from A to B</figcaption><div id="map-c"></div></figure>
+      </div>
+      <p class="hint">Click a region on any map, or a table row, to add it to the chart below (up to four).
+        Hatched means no data.</p>
+
+      <h2>Region against region over time</h2>
+      <div class="controls">
+        <label>Add region <select id="add-region"></select></label>
+        <label>Time step
+          <select id="step"><option value="year">Yearly</option><option value="month">Monthly</option></select>
+        </label>
+        <div id="chips" class="chips" aria-label="Regions in the chart"></div>
+      </div>
+      <figure class="card">
+        <figcaption id="series-title"></figcaption>
+        <div id="series" class="plot"></div>
+        <p class="hint">Lines use every market reporting in each period, so the set of markets can change along a line.
+          Hover to see how many. A break in a line means no qualifying data.</p>
+      </figure>
+
+      <h2>All regions, side by side</h2>
+      <div class="scroll"><table id="region-table"></table></div>
+    </section>
+
+    <section id="rice" class="tab">
+      <p class="eyebrow">Question 1 · Trend</p>
+      <h1 id="q1-title"></h1>
+      <p class="note" id="q1-warning"></p>
+      <div id="q1-stats" class="stats"></div>
+      <figure class="card">
+        <figcaption>Retail regular milled rice, PHP per kg (nominal)</figcaption>
+        <div class="controls"><label>Time step
+          <select id="q1-step"><option value="year">Yearly mean</option><option value="month">Monthly</option></select>
+        </label></div>
+        <div id="q1-chart" class="plot tall"></div>
+      </figure>
+      <h2>Months reported per year</h2>
+      <p>A year counts for a market only with 6 or more months. The combined average exists only when all three count.</p>
+      <div class="scroll"><table id="q1-months"></table></div>
+      <h2>Is the small panel typical today?</h2>
+      <p id="q1-side-text"></p>
+      <figure class="card"><figcaption>Annual rice price, PHP per kg</figcaption><div id="q1-side" class="plot short"></div></figure>
+    </section>
+
+    <section id="regions" class="tab">
+      <p class="eyebrow">Question 2 · Regions</p>
+      <h1>Who pays more, and where prices swing.</h1>
+      <p id="q2-answer" class="lede"></p>
+      <div class="two">
+        <figure class="card"><figcaption>Staple price level, % from national median, 2020 onward</figcaption><div id="q2-level" class="plot tall"></div></figure>
+        <figure class="card"><figcaption>Month-to-month volatility, %</figcaption><div id="q2-vol" class="plot tall"></div></figure>
+      </div>
+      <div class="two">
+        <figure class="card"><figcaption>Level on the map</figcaption><div id="q2-map"></div></figure>
+        <div>
+          <h2>Read with care</h2>
+          <ul id="q2-caveats"></ul>
+        </div>
+      </div>
+      <h2>Food by food</h2>
+      <div class="controls"><label>Show
+        <select id="q2-measure">
+          <option value="level_pct">Price level vs national median (%)</option>
+          <option value="volatility_pct">Month-to-month volatility (%)</option>
+        </select>
+      </label></div>
+      <div class="scroll"><table id="q2-grid" class="heat"></table></div>
+      <h2>Region summary</h2>
+      <div class="scroll"><table id="q2-table"></table></div>
+    </section>
+
+    <section id="inflation" class="tab">
+      <p class="eyebrow">Question 3 · Inflation</p>
+      <h1>What rose most, 2021 to 2025?</h1>
+      <p id="q3-answer" class="lede"></p>
+      <figure class="card"><figcaption>By category: median of its foods</figcaption><div id="q3-cats" class="plot short"></div></figure>
+      <div class="controls">
+        <label>Category <select id="q3-filter"></select></label>
+      </div>
+      <figure class="card"><figcaption>By food: median change across matched markets, %</figcaption><div id="q3-foods" class="plot"></div></figure>
+      <h2>Matched change beside a plain average</h2>
+      <div class="scroll"><table id="q3-table"></table></div>
+      <details><summary>Foods left out for too few matched markets</summary><div class="scroll"><table id="q3-excluded"></table></div></details>
+    </section>
+
+    <section id="method" class="tab">
+      <p class="eyebrow">Behind the numbers</p>
+      <h1>Data and method.</h1>
+      <h2>Rules that make the comparison fair</h2>
+      <ul>
+        <li>Retail prices only. A food is only compared within the same unit. Prices are nominal Philippine pesos.</li>
+        <li>Market first: each market gets one value per period (a year needs 6 months, January–June needs 4).</li>
+        <li>A region is the median of its markets. The national figure is the median of regions, or, for change, of matched markets.</li>
+        <li>Unusual prices (over 3× or under ⅓ of that month's national median) are flagged and kept; medians absorb them.</li>
+        <li>Rows WFP marks as aggregate exist only in 2020–2021. They are kept, and Q3 is also run without them.</li>
+      </ul>
+      <h2>Coverage</h2>
+      <figure class="card"><figcaption>Price rows per year</figcaption><div id="coverage-rows" class="plot short"></div></figure>
+      <h2>Quality audit</h2>
+      <div id="quality" class="stats"></div>
+      <h2>Largest local price spikes (flagged, not removed)</h2>
+      <div class="scroll"><table id="spikes"></table></div>
+      <h2>Integration with OCHA/PSA place codes</h2>
+      <p id="integration"></p>
+      <h2>Sources</h2>
+      <div class="scroll"><table id="sources"></table></div>
+      <p class="hint">Food prices: World Food Programme via HDX (CC BY-IGO). Admin codes: OCHA / PSA via HDX (CC BY-IGO).
+        Map shapes: geoBoundaries (NAMRIA, PSA, OCHA; CC BY 3.0 IGO).</p>
+    </section>
+  </main>
+
+  <div id="tip" role="status" hidden></div>
+  <script src="vendor/plotly.min.js"></script>
+  <script src="data.js"></script>
+  <script src="core.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
