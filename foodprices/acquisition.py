@@ -2,6 +2,7 @@
 import gzip
 import hashlib
 import json
+import logging
 import shutil
 import urllib.request
 import zipfile
@@ -11,6 +12,8 @@ from pathlib import Path
 import pandas as pd
 
 from .validation import validate_markets, validate_prices
+
+log = logging.getLogger(__name__)
 
 _HDX = "https://data.humdata.org/dataset"
 _WFP = f"{_HDX}/ea251823-8694-47b4-82d0-7d27f00e8aba/resource"
@@ -44,6 +47,7 @@ def _check(key, path):
 
 
 def sha256(path):
+    """SHA-256 fingerprint of a file, as hex text."""
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
@@ -80,12 +84,14 @@ def acquire(raw_dir, refresh=False, only=None):
             except OSError as error:
                 if not target.exists():
                     raise RuntimeError(f"cannot download {name} and no cached copy: {error}") from error
-                print(f"warning: refresh of {name} failed ({error}); using the cached snapshot")
+                log.warning("refresh of %s failed (%s); using the cached snapshot", name, error)
             else:
                 manifest[name] = {"url": url, "sha256": sha256(target),
                                   "bytes": target.stat().st_size, "retrieved": date.today().isoformat()}
                 manifest_path.write_text(json.dumps(manifest, indent=2) + "\n")
+                log.info("downloaded %s", name)
         if manifest.get(name, {}).get("sha256") != sha256(target):
             raise ValueError(f"{name} does not match manifest.json; delete it or run with --refresh")
+        log.info("checksum ok: %s", name)
         paths[key] = target
     return paths
